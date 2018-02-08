@@ -8,8 +8,10 @@
 - Decided to choose director for weekly meetings. [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) is chosen for this week.
 - Quick git usage brief
 - Previous years repositories and some famous repositories have examined
-  - [Tensonflow](https://github.com/tensorflow/tensorflow)
+  - [Tensorflow](https://github.com/tensorflow/tensorflow)
+
 ### To-Do
+
 Who | What | Due Date
 -----|------|-------
 Everyone | Crate personal wiki page | 09.02.2018
