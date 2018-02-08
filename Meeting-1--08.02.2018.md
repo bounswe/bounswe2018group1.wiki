@@ -15,6 +15,14 @@
 * Halil Samed Çıldır
 * Deniz Etkar
 
+### Agenda
+
+* Meet with group members
+* Learning basic usage of git/github
+* Learning wiki system
+* Creating labels and issues
+* Examine public repositories and choose some of them as an example 
+
 ### Actions
 - Group communicator has been chosen([Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata))
 - Decided to choose director for weekly meetings. [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) is chosen for this week.
