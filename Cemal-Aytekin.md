@@ -2,7 +2,7 @@ Hello there,
 
 I am Cemal. This is my 4th semester in Bogazici University. I am studying Computer Engineering here.
 
-I love Computer Science. I'm interested in algorithm and data structure. I have fallen in love coding. During these 4 semesters, I realize that I can be the happiest guy when my code runs.
+I love Computer Science. I'm interested in algorithm and data structure and have fallen in love with coding. During these 4 semesters, I realize that when my code runs, I can be the happiest guy in the world.
 
 # How to reach me
 
