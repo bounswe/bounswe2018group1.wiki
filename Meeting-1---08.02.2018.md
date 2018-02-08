@@ -10,3 +10,4 @@ Who | What
 -----|------
 Everyone | Crate personal wiki page
 [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit group wiki page
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Edit Readme file
