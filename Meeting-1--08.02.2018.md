@@ -3,6 +3,18 @@
 ### Date and Location
 * BU North Campus Study / 08.02.2018 17:00
 
+### Attendees
+
+*  Ahmet Yasin Alp
+* Ece Ata
+* Cemal Aytekin
+* Ali Alperen Durak
+* Hatice Melike Ecevit
+* Öncel Keleş
+* Volkan Yılmaz
+* Halil Samed Çıldır
+* Deniz Etkar
+
 ### Actions
 - Group communicator has been chosen([Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata))
 - Decided to choose director for weekly meetings. [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) is chosen for this week.
