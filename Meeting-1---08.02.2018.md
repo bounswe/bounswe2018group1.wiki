@@ -9,9 +9,9 @@
 * Quick git usage brief
 * Previous years repositories and some famous repositories have examined
 ### To-Do
-Who | What
------|------
-Everyone | Crate personal wiki page
+Who | What | Due Date
+-----|------|-------
+Everyone | Crate personal wiki page | 09.02.2018
 Everyone | Decide regular meeting day
-[Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit group wiki page
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Edit Readme file
+[Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit group wiki page | 09.02.2018
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Edit Readme file | 09.02.2018
