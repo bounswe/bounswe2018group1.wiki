@@ -11,3 +11,6 @@
 * [Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)
 * [Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
+
+## Meeting Notes.
+1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1---08.02.2018)
