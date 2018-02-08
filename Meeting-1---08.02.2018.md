@@ -4,7 +4,10 @@
 * BU North Campus Study / 08.02.2018 17:00
 
 ### Actions
-
+* Group communicator has chosen
+* Decided to choose director for weekly meetings. [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) is chosen for this week.
+* Quick git usage brief
+* Previous years repositories and some famous repositories have examined
 ### To-Do
 Who | What
 -----|------
