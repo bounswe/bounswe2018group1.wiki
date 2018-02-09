@@ -34,7 +34,7 @@
 
 Who | What | Due Date
 -----|------|-------
-Everyone | Crate personal wiki page | 09.02.2018
+Everyone | Create personal wiki page | 09.02.2018
 Everyone | Decide regular meeting day
 [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit group wiki page | 09.02.2018
 [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Edit Readme file | 09.02.2018
