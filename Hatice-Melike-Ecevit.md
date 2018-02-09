@@ -1,4 +1,4 @@
- # Welcome to my wiki page!
+1.  # Welcome to my wiki page!
 Hi there, I am Hatice. I am a sophomore year student here at Bogazici University Computer Engineering Department.
 
 
