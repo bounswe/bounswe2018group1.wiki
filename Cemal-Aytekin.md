@@ -4,7 +4,7 @@ I am Cemal. This is my 4th semester in Bogazici University. I am studying Comput
 
 I love Computer Science. I'm interested in algorithm and data structure and have fallen in love with coding. During these 4 semesters, I realize that when my code runs, I can be the happiest guy in the world.
 
-![a photo from Kilyos/Istanbul](https://tr.linkedin.com/in/cemal-aytekin-255ba6130)
+![a photo from Kilyos/Istanbul](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAmbAAAAJDMyZjM1NTAxLWRhMjktNDcwYS1iOTVjLTZkOThjZWFiODRiNA.jpg)
 
 ### How to reach me
 
