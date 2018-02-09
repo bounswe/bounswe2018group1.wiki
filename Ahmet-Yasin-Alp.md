@@ -1,3 +1,3 @@
-I'm Computer Engineering student at Bogazici Univercity(2015-Present).
+I'm Computer Engineering student at Bogazici University(2015-Present).
 
 My [Github](https://github.com/ahmetyalp) account.
