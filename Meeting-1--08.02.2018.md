@@ -41,6 +41,12 @@ Everyone | Decide regular meeting day
 
 ## Online Meeting 09.02.2018
 
+### Actions
+
+* Next week's director will be Ece
+
+### To-Do
+
 Who | What | Due Date
 -----|------|-------
 [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Label Editing
