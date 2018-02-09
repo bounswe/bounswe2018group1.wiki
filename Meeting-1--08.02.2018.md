@@ -53,3 +53,4 @@ Who | What | Due Date
 -----|------|-------
 [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Label Editing
 Everyone | Repository searching & Github learning
+Everyone | Send Google Document link to assistant 
