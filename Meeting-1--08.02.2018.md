@@ -44,6 +44,8 @@ Everyone | Decide regular meeting day
 ### Actions
 
 * Next week's director will be Ece
+* Meeting location will be Lounge if possible, otherwise Study
+* Group name and logo have been chosen.(BugBears)
 
 ### To-Do
 
