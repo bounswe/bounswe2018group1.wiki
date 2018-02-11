@@ -3,7 +3,7 @@
 ### Date and Location
 * BU North Campus Study / 08.02.2018 17:00
 
-![a selfie from meeting](https://ibb.co/dH3jMS)
+![a selfie from meeting](https://image.ibb.co/bEaLvn/Whats_App_Image_2018_02_08_at_17_36_21.jpg)
 
 ### Attendees
 
