@@ -27,3 +27,10 @@ payments to be sent directly from one party to another without going through a
 financial institution. Digital signatures provide part of the solution, but the main
 
 by Deniz Etkar
+
+### [Keras](https://github.com/keras-team/keras)
+
+* This library is very useful for Deep Learning in Python. Since it is new and developing stage, there are many issues opened and most of them are closed succesfully. By developing this library the training processes for Deep Learning, ImageProcessing for Computer Vision are taking less time by optimizing preprocessing process.
+* You can access issues easily. Labels on Keras help you organize and prioritize your work. You can apply labels to issues and pull requests to signify priority, category, or any other information you find useful.
+* Additionaly Keras helps you about how install it multiple platforms and how can use it within few code lines.
+By Volkan Yılmaz
