@@ -10,6 +10,7 @@ I like this repository because it has a well-organized ReadMe file.
 
 By Cemal Aytekin
 
+* ### [bitcoin](https://github.com/bitcoin/bitcoin)
 What is Bitcoin?
 ----------------
 
@@ -21,3 +22,5 @@ A Bit More Detailed Abstraction
 A purely peer-to-peer version of electronic cash would allow online
 payments to be sent directly from one party to another without going through a
 financial institution. Digital signatures provide part of the solution, but the main
+
+by Deniz Etkar
