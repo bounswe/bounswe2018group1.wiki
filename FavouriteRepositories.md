@@ -62,3 +62,9 @@ By Halil Samed Çıldır
 * This project about image processing. This is why I choose this project is one of my favorite project.
 
 By Ece Ata
+
+### [PyTorch](https://github.com/pytorch/pytorch)
+* Almost no labels at issues
+* There is no useful wiki page
+* ReadMe file is well written. One can easily understand what it is, how to install and key features.
+By Ahmet Yasin Alp
