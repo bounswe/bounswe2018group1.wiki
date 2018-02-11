@@ -8,7 +8,6 @@
 *  Ahmet Yasin Alp
 * Ece Ata
 * Cemal Aytekin
-* Ali Alperen Durak
 * Hatice Melike Ecevit
 * Öncel Keleş
 * Volkan Yılmaz
