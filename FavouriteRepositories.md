@@ -1,16 +1,19 @@
-* ### [TensorFlow](https://github.com/tensorflow/tensorflow)
+### [TensorFlow](https://github.com/tensorflow/tensorflow)
 
-I like this repository because it’s labels so useful and logical. The labels are used in issues clearly. Additionaly it has status bars to show build processing status on ReadMe. 
-
-By Cemal Aytekin
-
-* ### [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture)
-
-I like this repository because it has a well-organized ReadMe file. So we can easily get a basic knowledge why a to do app and can choose a sample for our app.
+* I like this repository because it’s labels so useful and logical. 
+* The labels are used in issues clearly. 
+* Additionaly it has status bars to show build processing status on ReadMe. 
 
 By Cemal Aytekin
 
-* ### [bitcoin](https://github.com/bitcoin/bitcoin)
+### [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture)
+
+* I like this repository because it has a well-organized ReadMe file. So we can easily get a basic knowledge why a to do app and can choose a sample for our app.
+* This project hosts each sample app in separate repository branches. For more information, we can see the README.md file in each branch.
+
+By Cemal Aytekin
+
+### [bitcoin](https://github.com/bitcoin/bitcoin)
 What is Bitcoin?
 ----------------
 
