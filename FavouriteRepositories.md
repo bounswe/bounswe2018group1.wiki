@@ -35,3 +35,13 @@ by Deniz Etkar
 * Additionaly Keras helps you about how install it on multiple platforms and how can use it within few code lines. It has good documentation.
 
 By Volkan Yılmaz
+
+### [GML Scripts](https://github.com/gmlscripts/scripts)
+
+GML is shortened for GameMaker Language, which is used for GameMaker Studio, developed by Yoyo Games. The programm is used for making games, mainly in 2D. The language has a basic structure and a user friendly interface. There are also scripts which user can define by him/herself. These scripts are basicly functions which runs the code in it whenever it is called.
+
+In this repository there are many scripts that are useful for checking collisions, creating data structures, a.i., and graphics coloring, shaders etc. 
+
+The licensing and contribution rules are stated in the readme file. 
+
+By Öncel Keleş
