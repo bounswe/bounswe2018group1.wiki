@@ -6,7 +6,7 @@ By Cemal Aytekin
 
 * ### [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture)
 
-I like this repository because it has a well-organized ReadMe file.
+I like this repository because it has a well-organized ReadMe file. So we can easily get a basic knowledge why a to do app and can choose a sample for our app.
 
 By Cemal Aytekin
 
