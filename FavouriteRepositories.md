@@ -33,6 +33,8 @@ by Deniz Etkar
 * This library is very useful for Deep Learning in Python. Since it is new and developing stage, there are many issues opened and most of them are closed succesfully. By developing this library the training processes for Deep Learning, ImageProcessing for Computer Vision are taking less time by optimizing preprocessing process.
 * You can access issues easily. Labels on Keras help you organize and prioritize your work for training process and testing process. You can apply labels to issues and pull requests to signify priority, category, or any other information you find useful.
 * Additionaly Keras helps you about how install it on multiple platforms and how can use it within few code lines. It has good documentation.
+*I like it since its labels are clear. It has no issue in wontfix label and if you want to work on it you can simply select help wanted labels etc. You can check whether someone asked before your question in questions labels
+
 
 By Volkan Yılmaz
 
