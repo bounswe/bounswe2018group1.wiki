@@ -45,3 +45,11 @@ By Volkan Yılmaz
    The licensing and contribution rules are stated in the readme file. 
 
 By Öncel Keleş
+
+### [OpenCV](https://github.com/opencv/opencv)
+
+* This library is one of the most used library for computer vision applications.
+* The main reason why I like this project is because it is backed by a company (Intel) and it is actively developed for years.
+* Also this repository has a very good coding style guide and contribution guidelines.
+
+By Halil Samed Çıldır
