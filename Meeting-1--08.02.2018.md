@@ -3,6 +3,8 @@
 ### Date and Location
 * BU North Campus Study / 08.02.2018 17:00
 
+![a selfie from meeting](https://ibb.co/dH3jMS)
+
 ### Attendees
 
 *  Ahmet Yasin Alp
