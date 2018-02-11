@@ -1,0 +1,19 @@
+* ### [TensorFlow](https://github.com/tensorflow/tensorflow)
+
+I like this repository because it’s labels so useful and logical. The labels are used in issues clearly. Additionaly it has status bars to show build processing status on ReadMe. 
+
+* ### [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture)
+
+I like this repository because it has a well-organized ReadMe file.
+
+What is Bitcoin?
+----------------
+
+Bitcoin is a cryptocurrency and worldwide payment system. It is the first decentralized digital currency, as the system works without a central bank or single administrator. The network is peer-to-peer and transactions take place between users directly, without an intermediary. These transactions are verified by network nodes through the use of cryptography and recorded in a public distributed ledger called a blockchain. Bitcoin was invented by an unknown person or group of people under the name Satoshi Nakamoto and released as open-source software in 2009. Bitcoins are created as a reward for a process known as mining. They can be exchanged for other currencies, products, and services. As of February 2015, over 100,000 merchants and vendors accepted bitcoin as payment. Research produced by the University of Cambridge estimates that in 2017, there are 2.9 to 5.8 million unique users using a cryptocurrency wallet, most of them using bitcoin.
+
+A Bit More Detailed Abstraction
+-------------------------------
+
+A purely peer-to-peer version of electronic cash would allow online
+payments to be sent directly from one party to another without going through a
+financial institution. Digital signatures provide part of the solution, but the main
