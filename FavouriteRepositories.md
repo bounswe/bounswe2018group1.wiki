@@ -55,3 +55,10 @@ By Öncel Keleş
 * Also this repository has a very good coding style guide and contribution guidelines.
 
 By Halil Samed Çıldır
+
+### [Caire](https://github.com/esimov/caire)
+
+* This is a content aware image resize library.
+* This project about image processing. This is why I choose this project is one of my favorite project.
+
+By Ece Ata
