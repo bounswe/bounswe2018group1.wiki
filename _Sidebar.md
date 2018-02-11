@@ -14,4 +14,4 @@
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
 
 ### Research
-[Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
+* [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
