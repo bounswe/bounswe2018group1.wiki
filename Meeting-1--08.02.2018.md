@@ -53,5 +53,6 @@ Everyone | Decide regular meeting day
 Who | What | Due Date
 -----|------|-------
 [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Label Editing
+[Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz) | Logo Design
 Everyone | Repository searching & Github learning
 Everyone | Send Google Document link to assistant 
