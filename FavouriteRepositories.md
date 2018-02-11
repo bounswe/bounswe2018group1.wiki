@@ -2,9 +2,13 @@
 
 I like this repository because it’s labels so useful and logical. The labels are used in issues clearly. Additionaly it has status bars to show build processing status on ReadMe. 
 
+By Cemal Aytekin
+
 * ### [Android Architecture Blueprints](https://github.com/googlesamples/android-architecture)
 
 I like this repository because it has a well-organized ReadMe file.
+
+By Cemal Aytekin
 
 What is Bitcoin?
 ----------------
