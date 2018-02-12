@@ -5,3 +5,4 @@
 * Add weekly meeting date and hour in meeting report.
 * Examine page of group 9 which is mentioned by instructor.
 * Examine labels and its titles.
+* Choose next week's director.
