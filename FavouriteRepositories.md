@@ -69,3 +69,9 @@ By Ece Ata
 * ReadMe file is well written. One can easily understand what it is, how to install and key features.
 
 By Ahmet Yasin Alp
+
+### [Web Developer Roadmap](https://github.com/kamranahmedse/developer-roadmap)
+* This one has a neatly done readMe file 
+* Issues and labels are very poor and commits are hard to understand
+
+By Hatice Melike Ecevit
