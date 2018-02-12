@@ -47,6 +47,7 @@ Everyone | Decide regular meeting day
 * Next week's director will be Ece
 * Meeting location will be Lounge if possible, otherwise Study
 * Group name and logo have been chosen.(BugBears)
+* A Doodle is created for regular meeting day
 
 ### To-Do
 
