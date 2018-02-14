@@ -31,11 +31,10 @@
 
 ### Actions
 - Discuss about requirements of project and determine the followings requirements:
-  1. Functional Requirements
-    1. User Requirements
-    2. System Requirements
-  2. Non-Functional Requirements
-
+  * Functional Requirements
+     * User Requirements
+     * System Requirements
+  * Non-Functional Requirements
 - We will also ask requirement of the costumer in the ps hour.
 - Decided how our communication plan is look like.
 - We determined the exact meeting date:
