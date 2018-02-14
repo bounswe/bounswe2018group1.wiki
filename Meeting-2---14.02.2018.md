@@ -31,7 +31,7 @@
 
 ### Actions
 - Discuss about requirements of project and determine the followings requirements:
-* 1. Functional Requirements
+  1. Functional Requirements
      1.1 User Requirements
      1.2 System Requirements
   2. Non-Functional Requirements
@@ -39,9 +39,9 @@
 - We will also ask requirement of the costumer in the ps hour.
 - Decided how our communication plan is look like.
 - We determined the exact meeting date:
-* Date : Monday
-* Hour : 19.00 - 20.00
-* Location: - Decided where we meet weekly. We will look a room at BM building. 
+  * Date : Monday
+  * Hour : 19.00 - 20.00
+  * Location: - Decided where we meet weekly. We will look a room at BM building. 
 - Discuss about our communication channel. We will use slack.
 - Ahmet, Ece, Volkan and Halil will participate the ps hour on this week.
 - Akın will be the director of next week.
