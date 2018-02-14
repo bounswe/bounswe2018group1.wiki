@@ -28,9 +28,12 @@
 
 ### Actions
 - Decided how our communication plan is look like.
+- Discuss about our communication channel. We will use slack.
+- Ahmet, Ece, Volkan and Halil will participate the ps hour on this week.
+- Akın will be the director of next week.
 - Decided our weekly meeting day is monday and hour is between 19.00 - 20.00.
-- Discuss about our communication channel. We use slack or github discussions.
-- 
+- Decided where we meet weekly. We will look a room at BM building.
+- Online meetings will be hold when they are needed.
 
 ### To-Do
 
