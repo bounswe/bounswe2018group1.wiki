@@ -30,7 +30,7 @@
 * Choose next week's director.
 
 ### Actions
-- Discuss about requirements of project and determine the followings requirements:
+- Discuss about requirements of project and determine the following requirements:
   * Functional Requirements
      * User Requirements
      * System Requirements
