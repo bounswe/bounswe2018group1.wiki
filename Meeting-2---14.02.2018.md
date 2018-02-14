@@ -1,7 +1,10 @@
 # Meeting 2
 
-### Date and Location
-* BU North Campus Study / 14.02.2018 18:00
+### Details
+
+* Date: 14 February 2018
+* Time: 18.00 - 19.40
+* Location: BU North Campus Study
 
 ### Attendees
 
@@ -27,13 +30,21 @@
 * Choose next week's director.
 
 ### Actions
-- Discuss about requirements of project and we will also ask requirement of the costumer in the ps hour.
+- Discuss about requirements of project and determine the followings requirements:
+* 1. Functional Requirements
+     1.1 User Requirements
+     1.2 System Requirements
+  2. Non-Functional Requirements
+
+- We will also ask requirement of the costumer in the ps hour.
 - Decided how our communication plan is look like.
+- We determined the exact meeting date:
+* Date : Monday
+* Hour : 19.00 - 20.00
+* Location: - Decided where we meet weekly. We will look a room at BM building. 
 - Discuss about our communication channel. We will use slack.
 - Ahmet, Ece, Volkan and Halil will participate the ps hour on this week.
 - Akın will be the director of next week.
-- Decided our weekly meeting day is monday and hour is between 19.00 - 20.00.
-- Decided where we meet weekly. We will look a room at BM building.
 - Online meetings will be hold when they are needed.
 
 ### To-Do
