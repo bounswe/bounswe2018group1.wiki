@@ -39,3 +39,9 @@
 
 Who | What | Due Date
 -----|------|-------
+[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Create and fill an issue style page | 16.02.2018
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Create and fill a meeting draft and communication plan page | 16.02.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) | Create and fill requirement page | 16.02.2018
+[Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz) | Create a slack gruop | 16.02.2018
+Everyone | Decide requirement of project | 16.02.2018
+Everyone | Create issues about project | 16.02.2018
