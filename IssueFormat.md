@@ -16,12 +16,12 @@ Issues are a great way to keep track of tasks, enhancements, and bugs for your p
 ## Platform
 * Platform: Documentation
 
-##Type
+## Type
 * Type: Bug
 * Type: Enhancement
 * Type: Question
 
-##Status
+## Status
 * Position: Abandoned
 * Position: Review Needed
 * Position: Duplicate
@@ -30,7 +30,7 @@ Issues are a great way to keep track of tasks, enhancements, and bugs for your p
 * Position: In-Process
 * Position: Invalid
 
-##Who
+## Who
 * Who: Personal
 * Who: Group-Work
 
