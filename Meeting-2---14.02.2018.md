@@ -40,7 +40,7 @@
 - We determined the exact meeting date:
   * Date : Monday
   * Hour : 19.00 - 20.00
-  * Location: - Decided where we meet weekly. We will look a room at BM building. 
+  * Location: Decided where we meet weekly. We will look a room at BM building. 
 - Discuss about our communication channel. We will use slack.
 - Ahmet, Ece, Volkan and Halil will participate the ps hour on this week.
 - Akın will be the director of next week.
