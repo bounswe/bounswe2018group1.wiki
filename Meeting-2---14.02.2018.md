@@ -32,8 +32,8 @@
 ### Actions
 - Discuss about requirements of project and determine the followings requirements:
   1. Functional Requirements
-   1. User Requirements
-   2. System Requirements
+    1. User Requirements
+    2. System Requirements
   2. Non-Functional Requirements
 
 - We will also ask requirement of the costumer in the ps hour.
