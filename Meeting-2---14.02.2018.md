@@ -1,3 +1,19 @@
+# Meeting 2
+
+### Date and Location
+* BU North Campus Study / 14.02.2018 18:00
+
+### Attendees
+
+* Ahmet Yasin Alp
+* Ece Ata
+* Cemal Aytekin
+* Hatice Melike Ecevit
+* Akın İlerle
+* Volkan Yılmaz
+* Halil Samed Çıldır
+* Deniz Etkar
+
 ### Agenda
 
 * Read and discuss the task of our group. The task is Living History Project and description available on piazza.
@@ -9,3 +25,14 @@
 * Discuss label and issue formatting.
 * Discuss attendence of ps hours.
 * Choose next week's director.
+
+### Actions
+- Decided how our communication plan is look like.
+- Decided our weekly meeting day is monday and hour is between 19.00 - 20.00.
+- Discuss about our communication channel. We use slack or github discussions.
+- 
+
+### To-Do
+
+Who | What | Due Date
+-----|------|-------
