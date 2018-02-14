@@ -27,6 +27,7 @@
 * Choose next week's director.
 
 ### Actions
+- Discuss about requirements of project and we will also ask requirement of the costumer in the ps hour.
 - Decided how our communication plan is look like.
 - Discuss about our communication channel. We will use slack.
 - Ahmet, Ece, Volkan and Halil will participate the ps hour on this week.
