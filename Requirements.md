@@ -24,8 +24,8 @@
 			1.1.2.5. Users shall be able to leave a comment to a memory
 			1.1.2.6. Users shall be able to like a memory
 			1.1.2.7. Users shall be able to see his/hers memories
-				1.1.2.7.1. Users shall be able to edit his/hers memories
-				1.1.2.7.2. Users shall be able to delete his/hers memories
+				1.1.2.7.1. Users should be able to edit his/hers memories
+				1.1.2.7.2. Users should be able to delete his/hers memories
 			1.1.2.7. Users shall be able to add annotations to the images of the memories
 	
 	1.2. System Requirements
