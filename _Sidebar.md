@@ -11,6 +11,7 @@
 
 ### Project
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
+* [Communication Plan]()
 
 ### Meeting Notes
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
