@@ -1,6 +1,6 @@
 Meeting Type | Audience | Subject | Where | Delivery Method | Frequency
 ------|------|------|-------|------|------
-Weekly meeting | All team members | Weekly challenge discussion and task distribution | Any available room in BM | Face to face | Every Monday
+Weekly meeting | All team members | Weekly challenge discussion and task distribution | Any available room in BM | Face to face / Synchronous | Every Monday
 Online meeting | All team members | Reviewing what we have done | Skype | Online / Synchronous | When needed
 General | All team members | Weekly discussions about task of the week | Slack | Online / Asynchronous | Every week
 General | All team members | Weekly building the agenda | Whatsapp | Online / Asynchronous | When needed to notify members
