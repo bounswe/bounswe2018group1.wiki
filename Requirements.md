@@ -2,16 +2,16 @@
 
 ## 1.Functional Requirements
 	
-	1.1. User Requirements
-		1.1.1. Unregistered Users
-			1.1.1.1. Register: Unregistered users shall be able to register to the system.
-				1.1.1.1.1. Registration form contains mandatory fields which are username, password and e-mail address
-				1.1.1.1.2. Users shall be able to use authentication while registering
-		1.1.2. Registered Users
-			1.1.2.1. Users shall be able to login
-			1.1.2.2. Users shall be able to share memories
-				1.1.2.2.1. Memories shall have a location information
-				1.1.2.2.2. Memories shall have a time information
+### 1.1. User Requirements
+       * 1.1.1. Unregistered Users
+              * 1.1.1.1. Register: Unregistered users shall be able to register to the system.
+	               * 1.1.1.1.1. Registration form contains mandatory fields which are username, password and e-mail address
+		       * 1.1.1.1.2. Users shall be able to use authentication while registering
+       * 1.1.2. Registered Users
+	      * 1.1.2.1. Users shall be able to login
+	      * 1.1.2.2. Users shall be able to share memories
+	      * 1.1.2.2.1. Memories shall have a location information
+              * 1.1.2.2.2. Memories shall have a time information
 				1.1.2.2.3. Memories shall be able to contain photos
 				1.1.2.2.4. Memories shall be able to contain audio
 				1.1.2.2.5. Memories shall be able to contain a video
