@@ -4,7 +4,7 @@
 	
 ### 1.1. User Requirements
 * 1.1.1. Unregistered Users
-..* 1.1.1.1. Register: Unregistered users shall be able to register to the system.
+* 1.1.1.1. Register: Unregistered users shall be able to register to the system.
 	          * 1.1.1.1.1. Registration form contains mandatory fields which are username, password and e-mail address
 		       * 1.1.1.1.2. Users shall be able to use authentication while registering
        * 1.1.2. Registered Users
