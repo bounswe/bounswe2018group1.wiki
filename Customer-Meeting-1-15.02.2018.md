@@ -1,9 +1,21 @@
 # Customer Meeting
-
+## Details
+* Location: BM A4
+* Date: 15.02.2018 16.00 - 17.00
+### Requirements
 * There is only one type of post that can be crated by users.(Memory Items)
 * Post can contain:
-  * Multimedias like image, video, sound
-** Location
-** Comment
-** Time
-** Description and Story
+  * Multimedias like image, video, sound(optional)
+  * Location(optional)(There will be Google Maps support)
+  * Comment. They also can have multimedias
+  * Time
+  * Description and Story
+  * Tags(optional)
+* Users can add annotation. It can be added everywhere of post like on images, part of texts at story etc.
+  * It can be implemented as browser extension or embedded.
+  * It must compatible to W3C standart(json format).
+* There must be a recommendation system based on user's likes and comments.
+* There are two type of user:
+  * Registered
+  * Non-registered
+* Non-registered users can't see user profiles .
