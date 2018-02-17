@@ -39,4 +39,16 @@
    * 1.2.1.5. System shall recommend memories
 
 ## 2. Nonfunctional Requirements
-### 2.1. Security
+* 2.1 Security
+   * 2.1.1 Database system shall be protected.
+   * 2.1.2 Privacy of user data shall be protected.
+
+* 2.2 Availability
+   * 2.2.1 The application is expected to have a web and mobile (Android) client.
+   * 2.2.2 The language of the application shall be in English.
+   * 2.2.3 Users shall navigate to every page within the application using at most 3 links.
+   * 2.2.4 The system shall have both Android and Web versions.
+* 2.3 Annotation
+   * 2.3.1 The W3C Web Annotation Data Model shall be used to annotate items.
+* 2.4 Performance
+   * 2.4.1 The system should be able to respond to requests within 5 second.
