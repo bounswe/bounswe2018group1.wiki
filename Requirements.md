@@ -1,13 +1,21 @@
 # Requirements
 
+## Glossaries
+* **Admin**: A person who can manage other users' sharing and memories on the system.
+* **Unregistered User**: A person who anonymously viewing and searching memories, but can't do any editing.
+* **Registered User**: A person who has an account, can share memories and can see others' profiles.
+* **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
+* **Username**: A specific handle that is uniqe for each registered user.
+* **Password**: A specific sequence of characters that will allow registered users to access to the system.
+
 ## 1.Functional Requirements
 	
 ### 1.1. User Requirements
-* 1.1.1. Guest Users
-   * 1.1.1.1. Register: Guest users shall be able to register to the system.
+* 1.1.1. Unregistered Users
+   * 1.1.1.1. Register: Unregistered users shall be able to register to the system.
       * 1.1.1.1.1. Registration form contains mandatory fields which are username, 
                    password and e-mail address
-         * 1.1.1.1.2. Guest Users shall be able to use authentication while registering
+         * 1.1.1.1.2. Unregistered Users shall be able to use authenticate with their Facebook accounts while registering.
 * 1.1.2. Registered Users
    * 1.1.2.1. Users shall be able to login
    * 1.1.2.2. Users shall be able to share memories
