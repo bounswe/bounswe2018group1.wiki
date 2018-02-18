@@ -6,7 +6,7 @@
 * Ahmet Yasin Alp
 * Ece Ata
 * Halil Samed Çıldır
-### Requirements by customer
+## Requirements by customer
 * There is only one type of post that can be crated by users.(Memory Items)
 * Post can contain:
   * Multimedias like image, video, sound(optional)
