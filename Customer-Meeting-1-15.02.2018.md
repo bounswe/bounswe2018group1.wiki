@@ -2,6 +2,9 @@
 ## Details
 * Location: BM A4
 * Date: 15.02.2018 16.00 - 17.00
+## Attendees
+* Ahmet Yasin Alp
+* Ece Ata
 ### Requirements by customer
 * There is only one type of post that can be crated by users.(Memory Items)
 * Post can contain:
