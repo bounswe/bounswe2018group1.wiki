@@ -7,11 +7,12 @@
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
 * **Username**: A specific handle that is uniqe for each registered user.
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
+* **Memory**: A post that may contain photos, videos, audio and text stories.
 
 ## 1.Functional Requirements
 	
 ### 1.1. User Requirements
-* 1.1.1. Unregistered Users
+* 1.1.1. Unregistered Userss
    * 1.1.1.1. Register: Unregistered users shall be able to register to the system.
       * 1.1.1.1.1. Registration form contains mandatory fields which are username, 
                    password and e-mail address
