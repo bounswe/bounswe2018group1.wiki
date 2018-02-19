@@ -17,6 +17,7 @@
 ### Meeting Notes
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
 1. [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-2---14.02.2018)
+1. [Meeting 3 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-3---19.02.2018)
 
 ### Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
