@@ -61,4 +61,4 @@
 * 2.3 Annotation
    * 2.3.1 The W3C Web Annotation Data Model shall be used to annotate items.
 * 2.4 Performance
-   * 2.4.1 The system should be able to respond to requests within 3 second.
+   * 2.4.1 The system should be able to respond to requests within 3 second with at least 16 mbit internet speed.
