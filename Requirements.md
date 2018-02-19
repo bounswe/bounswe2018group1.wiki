@@ -31,12 +31,12 @@
       * 1.1.2.3.2. Users shall be able to search memories based on username
       * 1.1.2.3.3. Users shall be able to search memories based on a spesific string 
                    in stories
-   * 1.1.2.4. Users shall be able to change his/hers password and e-mail
+   * 1.1.2.4. Users shall be able to change his/her password and e-mail
    * 1.1.2.5. Users shall be able to leave a comment to a memory
    * 1.1.2.6. Users shall be able to like a memory
-   * 1.1.2.7. Users shall be able to see his/hers memories
-      * 1.1.2.7.1. Users should be able to edit his/hers memories
-      * 1.1.2.7.2. Users should be able to delete his/hers memories
+   * 1.1.2.7. Users shall be able to see his/her memories
+      * 1.1.2.7.1. Users should be able to edit his/her memories
+      * 1.1.2.7.2. Users should be able to delete his/her memories
    * 1.1.2.8. Users shall be able to add annotations to the images of the memories
 	
 ### 1.2. System Requirements
