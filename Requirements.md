@@ -7,7 +7,7 @@
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
 * **Username**: A specific handle that is uniqe for each registered user.
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
-* **Memory**: A post that may contain photos, videos, audio and text stories.
+* **Memory**: A post that may contain photos, videos, audios and text stories.
 
 ## 1.Functional Requirements
 	
