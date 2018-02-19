@@ -23,3 +23,4 @@
   * Registered
   * Non-registered
 * Non-registered users can't see user profiles .
+* There should be global map at home page which shows all posts according to locations.
