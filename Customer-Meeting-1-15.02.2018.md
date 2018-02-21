@@ -8,6 +8,7 @@
 * Halil Samed Çıldır
 ## Requirements by customer
 * There is only one type of post that can be crated by users.(Memory Items)
+* Users have profile pages that contains shared posts and liked posts by them.
 * Post can contain:
   * Multimedias like image, video, sound(optional)
   * Location(optional)(There will be Google Maps support)
