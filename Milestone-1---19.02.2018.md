@@ -3,5 +3,5 @@ The aim of this milestone is to finish the discussion of the requirements and pr
 
 
 # Deliverables
-* Requirements Document
-* Communication Plan
+* [Requirements Document](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
