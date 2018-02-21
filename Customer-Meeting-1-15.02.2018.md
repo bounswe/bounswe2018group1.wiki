@@ -1,7 +1,8 @@
 # Customer Meeting
 ## Details
+* Date: 15.02.2018 
+* Time: 16.00 - 17.00
 * Location: BM A4
-* Date: 15.02.2018 16.00 - 17.00
 ## Attendees
 * Ahmet Yasin Alp
 * Ece Ata
