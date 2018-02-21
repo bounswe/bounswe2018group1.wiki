@@ -16,3 +16,21 @@
 1. [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-2---14.02.2018)
 1. [Customer Meeting 1 - 15.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
 1. [Meeting 3 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-3---19.02.2018)
+
+### Project
+* [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
+* [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
+
+### Milestones
+1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
+
+### Research
+* [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
+
+### Useful Resources
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+### Guide
+* [Issue Format](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
+* [GitHub Guides](https://guides.github.com/)
