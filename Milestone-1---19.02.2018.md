@@ -4,5 +4,4 @@ The aim of this milestone is to finish the discussion of the requirements and pr
 
 # Deliverables
 * Requirements Document
-
 * Communication Plan
