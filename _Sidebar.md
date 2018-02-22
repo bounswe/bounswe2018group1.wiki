@@ -36,3 +36,4 @@
 ### Guide
 * [Issue Format](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
 * [GitHub Guides](https://guides.github.com/)
+* [ProjectLibre](http://adte.ca/pdf/ProjectLibre.pdf)
