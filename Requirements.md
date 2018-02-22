@@ -34,7 +34,7 @@
       * 1.1.2.7.2. Users should be able to delete his/her memories.
    * 1.1.2.8. Users shall be able to add annotations to the memories.
    * 1.1.2.9. Users shall be able to see a list of memories that he/she liked.
-* 1.1.3. Memory
+* 1.1.3. Memory Features
    * 1.1.3.1. Memories shall be able to contain location information.
    * 1.1.3.2. Memories shall have a time information.
    * 1.1.3.3. Memories shall be able to contain photos.
@@ -42,13 +42,15 @@
    * 1.1.3.5. Memories shall be able to contain a video.
    * 1.1.3.6. Memories shall be able to contain a story.
    * 1.1.3.7. Memories shall be able to have tags.
-* 1.1.4. Search
+* 1.1.4. Search Conditions
    * 1.1.4.1. Users shall be able to search memories based on location.
    * 1.1.4.2. Users shall be able to search memories based on username.
    * 1.1.4.3. Users shall be able to search memories based on a spesific string  
               in stories.
    * 1.1.4.4. Users shall be able to search memories based on the time of the memory.
    * 1.1.4.5. Users shall be able to search memories based on tags.
+* 1.1.5. Profile Page
+
 ### 1.2. System Requirements
 * 1.2.1. Recommendation Requirements
    * 1.2.1.1. System shall recommend memories.
