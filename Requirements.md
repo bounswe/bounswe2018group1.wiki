@@ -16,14 +16,15 @@
 ### 1.1. User Requirements
 
 * 1.1.1. Unregistered Users
-   * 1.1.1.1. Register: Unregistered users shall be able to register to the system.
-      * 1.1.1.1.1. Registration form contains mandatory fields which are username, 
+   * **1.1.1.1. Register**
+      * 1.1.1.1.1. Unregistered users shall be able to register to the system.
+      * 1.1.1.1.2. Registration form contains mandatory fields which are username, 
                    password and e-mail address.
-      * 1.1.1.1.2. Unregistered Users shall be able to use authenticate with their Facebook accounts while registering.
-      * 1.1.1.1.3. Unregistered Users shall be able to search, browse for memories.
-      * 1.1.1.1.4. Unregistered Users should not to create new memories.
-      * 1.1.1.1.5. Unregistered Users should not to like or comment current memories.
-      * 1.1.1.1.6. Unregistered Users should not to do annotations on the memories.
+      * 1.1.1.1.3. Unregistered Users shall be able to use authenticate with their Facebook accounts while registering.
+   * 1.1.1.2. Unregistered Users shall be able to search, browse for memories.
+   * 1.1.1.3. Unregistered Users should not be able to create new memories.
+   * 1.1.1.4. Unregistered Users should not be able to like or comment current memories.
+   * 1.1.1.5. Unregistered Users should not be able to do annotations on the memories.
 
 * 1.1.2. Registered Users
    * 1.1.2.1. Registered users shall be able to login.
