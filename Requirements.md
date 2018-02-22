@@ -24,13 +24,6 @@
 * 1.1.2. Registered Users
    * 1.1.2.1. Registered users shall be able to login
    * 1.1.2.2. Registered users shall be able to share memories
-      * 1.1.2.2.1. Memories shall be able to contain location information
-      * 1.1.2.2.2. Memories shall have a time information
-      * 1.1.2.2.3. Memories shall be able to contain photos
-      * 1.1.2.2.4. Memories shall be able to contain audio
-      * 1.1.2.2.5. Memories shall be able to contain a video
-      * 1.1.2.2.6. Memories shall be able to contain a story
-      * 1.1.2.2.7. Memories shall be able to have tags
    * 1.1.2.3. Users shall be able to search in memories
       * 1.1.2.3.1. Users shall be able to search memories based on location
       * 1.1.2.3.2. Users shall be able to search memories based on username
@@ -45,7 +38,15 @@
       * 1.1.2.7.1. Users should be able to edit his/her memories
       * 1.1.2.7.2. Users should be able to delete his/her memories
    * 1.1.2.8. Users shall be able to add annotations to the memories
-   * 1.1.2.9. Users shall be able to see a list of memories that he/she liked.
+   * 1.1.2.9. Users shall be able to see a list of memories that he/she liked
+* 1.1.3. Memory
+   * 1.1.3.1. Memories shall be able to contain location information
+   * 1.1.3.2. Memories shall have a time information
+   * 1.1.3.3. Memories shall be able to contain photos
+   * 1.1.3.4. Memories shall be able to contain audio
+   * 1.1.3.5. Memories shall be able to contain a video
+   * 1.1.3.6. Memories shall be able to contain a story
+   * 1.1.3.7. Memories shall be able to have tags
 	
 ### 1.2. System Requirements
 * 1.2.1. Recommendation Requirements
