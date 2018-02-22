@@ -28,6 +28,8 @@
 
 ### Useful Resources
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Gun Chart-1](https://www.smartdraw.com/gantt-chart/gantt-chart-software.htm)
+* [Gun Chart-2](https://www.smartsheet.com/gantt-chart-software)
 
 ### Guide
 * [Issue Format](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
