@@ -46,7 +46,7 @@
    * 1.1.4.2. Users shall be able to search memories based on username.
    * 1.1.4.3. Users shall be able to search memories based on a spesific string  
               in stories.
-   * 1.1.4.4. Users shall be able to search memories based on time.
+   * 1.1.4.4. Users shall be able to search memories based on the time of the memory.
    * 1.1.4.5. Users shall be able to search memories based on tags.
 ### 1.2. System Requirements
 * 1.2.1. Recommendation Requirements
