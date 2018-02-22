@@ -2,6 +2,7 @@
 
 ## Glossaries
 * **Admin**: A person who can manage other users' sharing and memories on the system.
+
 * **Unregistered User**: A person who anonymously viewing and searching memories, but can't do any editing.
 * **Registered User**: A person who has an account, can share memories and can see others' profiles.
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
