@@ -52,8 +52,8 @@
 * 1.2.1. Recommendation Requirements
    * 1.2.1.1. System shall recommend memories.
       * 1.2.1.1.1. Recommendations shall be based on likes.
-      * 1.2.1.1.1. Recommendations shall be based on location.
-      * 1.2.1.1.1. Recommendations shall be based on tags.
+      * 1.2.1.1.2. Recommendations shall be based on location.
+      * 1.2.1.1.3. Recommendations shall be based on tags.
 ## 2. Nonfunctional Requirements
 * 2.1. Security
    * 2.1.1. Database system shall be protected.
