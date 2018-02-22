@@ -25,12 +25,6 @@
    * 1.1.2.1. Registered users shall be able to login.
    * 1.1.2.2. Registered users shall be able to share memories.
    * 1.1.2.3. Users shall be able to search in memories.
-      * 1.1.2.3.1. Users shall be able to search memories based on location.
-      * 1.1.2.3.2. Users shall be able to search memories based on username.
-      * 1.1.2.3.3. Users shall be able to search memories based on a spesific string 
-                   in stories.
-      * 1.1.2.3.4. Users shall be able to search memories based on time.
-      * 1.1.2.3.5. Users shall be able to search memories based on tags.
    * 1.1.2.4. Users shall be able to change his/her password and e-mail.
    * 1.1.2.5. Users shall be able to leave a comment to a memory.
    * 1.1.2.6. Users shall be able to like a memory.
@@ -47,7 +41,13 @@
    * 1.1.3.5. Memories shall be able to contain a video.
    * 1.1.3.6. Memories shall be able to contain a story.
    * 1.1.3.7. Memories shall be able to have tags.
-	
+* 1.1.4. Search
+   * 1.1.4.1. Users shall be able to search memories based on location.
+   * 1.1.4.2. Users shall be able to search memories based on username.
+   * 1.1.4.3. Users shall be able to search memories based on a spesific string  
+              in stories.
+   * 1.1.4.4. Users shall be able to search memories based on time.
+   * 1.1.4.5. Users shall be able to search memories based on tags.
 ### 1.2. System Requirements
 * 1.2.1. Recommendation Requirements
    * 1.2.1.1. System shall recommend memories.
