@@ -14,6 +14,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
+* [Customer Meeting #2](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-2-22.02.2018)
 
 ### Meeting Notes
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
