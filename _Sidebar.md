@@ -10,6 +10,7 @@
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
 
 ### Project
+* [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
