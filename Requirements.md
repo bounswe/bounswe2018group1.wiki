@@ -55,7 +55,9 @@
    * 1.1.4.4. Users shall be able to search memories based on the time of the memory.
    * 1.1.4.5. Users shall be able to search memories based on tags.
 
-* 1.1.5. Profile Page
+* 1.1.5. Home Page Requirements
+
+* 1.1.6. Profile Page Requirements
 
 ### 1.2. System Requirements
 
