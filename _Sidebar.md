@@ -30,6 +30,7 @@
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Gun Chart-1](https://www.smartdraw.com/gantt-chart/gantt-chart-software.htm)
 * [Gun Chart-2](https://www.smartsheet.com/gantt-chart-software)
+* [Requirement Guide](http://www.wiki-zero.com/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVxdWlyZW1lbnQ)
 
 ### Guide
 * [Issue Format](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
