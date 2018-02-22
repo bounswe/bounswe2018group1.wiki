@@ -1,5 +1,5 @@
 # Customer Meeting
-## Details
+## Dates and Location
 * Date: 15.02.2018 
 * Time: 16.00 - 17.00
 * Location: BM A4
