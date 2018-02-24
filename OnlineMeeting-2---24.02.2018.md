@@ -33,6 +33,7 @@ should be able to annotated.
 - Discuss about homepage requirements. 
    * There should be 2 tabs. One based on popularity in likes/comments and the other one based on location.
 - Discuss about project plan and how detailed should it be.
+- Decided to change our online meeting platform from Skype to Hangouts in our communication plan.
 
 ### To-Do
 
