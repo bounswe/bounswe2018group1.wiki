@@ -1,5 +1,4 @@
 # **Living History Project**
 
-## **INTRODUCTION**
-This project is an crowdsourcing application for documenting stories of people. It will allow living history posts, including location,time, and story. Living history stories may refer to tangible things or not, such as a trolleybus (Figure 3) or how people used to visit each other during holidays. Stories are often related to a given time, people, and location. Support for such information must be given.
-
+## **SUMMARY**
+This project creates an environment to users in order to share their memories and search other memories from other people. These memories varies such as images, audio, and video formats. Memories consists of different stories with them, including location, time, and story. Living history stories may refer to tangible things or not, such as an antique trolleybus or it can also be how people used to visit each other during holidays. Since users can see and comment, like, and even annotate existing items of other memory posts, stories can be transmitted through generations. Annotations may support various purposes, such as elaboration, translation, meta information, question, and answer so that memories can be understood by others unambiguously. Memories can be also reached through the map, therefore people can see memories with their stories near them easily as memories are often related to places. This application can also recommend things as well. 
