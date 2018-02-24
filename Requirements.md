@@ -69,8 +69,8 @@
       * **1.1.6.1.1.** Users shall be able to see their posted memories in their profile pages.
       * **1.1.6.1.2.** Users should be able to edit his/her memories in their profile pages.
       * **1.1.6.1.3.** Users should be able to delete his/her memories in their profile pages.
-   * **1.1.6.1. Other user's profile pages**
-      * **1.1.6.1.1.** Users shall be able to see the memories other users posted in their profile page.
+   * **1.1.6.2. Other user's profile pages**
+      * **1.1.6.2.1.** Users shall be able to see the memories other users posted in their profile page.
 
 * **1.1.7 Annotations**
    * **1.1.7.1.** Users shall be able to add annotation to images in a memory.
