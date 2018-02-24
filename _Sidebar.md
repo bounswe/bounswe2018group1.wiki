@@ -13,6 +13,8 @@
 * [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
+
+### Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-2-22.02.2018)
 
@@ -20,7 +22,7 @@
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
 1. [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-2---14.02.2018)
 1. [Meeting 3 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-3---19.02.2018)
-1. [Online Meeting 2 - 24.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-2---24.02.2018)
+    1. [Online Meeting 2 - 24.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-2---24.02.2018)
 ### Milestones
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
 
