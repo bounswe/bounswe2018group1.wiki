@@ -8,7 +8,7 @@
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
 * **Username**: A specific handle that is uniqe for each registered user.
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
-* **Memory**: A post that may contain photos, videos, times, audios and text stories.
+* **Memory**: Memory is the way users share a post in our app/website. It can contain images, video, texts and it has a specific time and a location.
 * **Story**: Text explanation of the memory.
 * **Profile Page**: 
 * **Tags**: 
