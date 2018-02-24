@@ -18,7 +18,7 @@
 
 * Discuss about 1.1.7 Annotations in the requirements and elaborate on which type of content can be annotated.
 * Discuss about 1.1.6. Profile Page Requirements.
-* Rewriting Memory definition in glossary and adding a definition for Profilepage.
+* Rewriting Memory definition in glossary
 * Deciding on what should we add to project plan, durations and assignees
 
 ### Actions
