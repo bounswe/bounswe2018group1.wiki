@@ -42,5 +42,5 @@ Everyone | Read Annotations slide from piazza | 25.02.2018
 Everyone | Prepare a draft for the project plan | 24.02.2018-23.00
 [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Ak%C4%B1n-%C4%B0lerle)| Revise profile page requirements | 
 [Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) | Add Memory definition to the glossary | 24.02.2018-23.00
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) and [Cemal](ttps://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Merge project plan drafts | 25.02.2018-23.59
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) and [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Merge project plan drafts | 25.02.2018-23.59
 
