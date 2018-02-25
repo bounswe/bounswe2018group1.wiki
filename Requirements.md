@@ -10,8 +10,7 @@
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
 * **Memory**: Memory is the way users share a post in our app/website. It can contain images, video, texts and it has a specific time and a location.
 * **Story**: Text explanation of the memory.
-* **Profile Page**: 
-* **Tags**: 
+* **Profile Page**: A page that is unique to each user where user can see memories shared by the owner of that profile page.
 
 ## 1.Functional Requirements
 	
@@ -61,8 +60,10 @@
    * **1.1.4.5.** Users shall be able to search memories based on tags.
 
 * **1.1.5. Homepage**
-   * **1.1.5.1.** Homepage shall contain a map-view section where users can see previously posted memories in a map as pins.
-   * **1.1.5.2.** Users can go to a specific location and see all the memories there int the map.
+   * **1.1.5.1.** Homepage shall contain 2 tabs.
+      * **1.1.5.1.1.** In the first tab, memories shall be listed based on popularity which is determined by comments/likes.
+      * **1.5.1.1.2.** In the second tab, memories are shown based on memory location.
+   * **1.1.5.2.** Users can go to a specific location and see all the memories there in the map.
 
 * **1.1.6. Profile page**
    * **1.1.6.1. User's own profile page**
