@@ -22,6 +22,7 @@
 * [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2018group1/wiki/Project-Plan)
 
 ### Milestones
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
