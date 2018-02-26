@@ -18,6 +18,8 @@
 1. [Meeting 3 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-3---19.02.2018)
 1. [Customer Meeting 2 - 22.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-2-22.02.2018)
 1. [Online Meeting 2 - 24.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-2---24.02.2018)
+1. [Meeting 4 - 26.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-4-26.02.2018)
+
 ### Project
 * [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
