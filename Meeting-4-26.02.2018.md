@@ -1,9 +1,9 @@
 # Meeting 4
 
 ### Details
-Date: 26.02.2018
-Time: 19.05 - 20.05
-Location: BM A5
+* **Date**: 26.02.2018
+* **Time**: 19.05 - 20.05
+* **Location**: BM A5
 
 ### Attendees
 * Halil Samed Çıldır
