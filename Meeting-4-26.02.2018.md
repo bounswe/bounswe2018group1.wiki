@@ -38,9 +38,9 @@ Location: BM A5
    * Profile Page
    * Edit Page
    * Explore Page
-   * Adding Memory Page
+   * Create New Memory Page
    * Home Page Map View
-   * Home Page Post View
+   * Home Page Flow View
    * Navigation Menu
    * Search Page
    * Settings Page
@@ -53,12 +53,17 @@ Location: BM A5
 Who | What | Due Date
 -----|------|-------
 [Akın](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
-[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Create mock-ups for Login and Register Page | 4.03.2018
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Profile Page  | 4.03.2018
+[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Create mock-up for Home Page Flow View| 4.03.2018
+[Volkan](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Navigation Menu | 4.03.2018
+[Öncel](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Search Page | 4.03.2018
+[Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Create New Memory Page| 4.03.2018
+[Deniz](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Settings Page| 4.03.2018
+[Halil Samed](https://github.com/bounswe/bounswe2018group1/wiki/) | Edit our milestones page| 4.03.2018
+[Everyone]| Search an application for designing our mock-ups | 4.03.2018
+
+
+
 
 
 
