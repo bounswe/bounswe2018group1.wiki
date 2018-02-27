@@ -49,3 +49,16 @@ Location: BM A5
 * We discuss about our milestones and decided to determine more.
 * We analyzed our high level Project Plan. 
 * Next week director will be Öncel Keleş.
+
+Who | What | Due Date
+-----|------|-------
+[Akın](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
+
+
+
