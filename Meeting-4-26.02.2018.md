@@ -55,6 +55,7 @@ Who | What | Due Date
 [Akın](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-ups for Login and Register Page | 4.03.2018
 [Hatice](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Profile Page  | 4.03.2018
 [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Create mock-up for Home Page Flow View| 4.03.2018
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Home Page Map View | 4.03.2018
 [Volkan](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Navigation Menu | 4.03.2018
 [Öncel](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Search Page | 4.03.2018
 [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Create New Memory Page| 4.03.2018
