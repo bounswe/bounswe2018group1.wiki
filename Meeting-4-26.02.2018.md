@@ -60,7 +60,7 @@ Who | What | Due Date
 [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Create New Memory Page| 4.03.2018
 [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Settings Page| 4.03.2018
 [Halil Samed](https://github.com/bounswe/bounswe2018group1/wiki/) | Edit our milestones page| 4.03.2018
-[Everyone]| Search an application for designing our mock-ups | 4.03.2018
+Everyone | Search an application for designing our mock-ups | 27.03.2018
 
 
 
