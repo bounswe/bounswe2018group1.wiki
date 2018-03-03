@@ -24,23 +24,23 @@
 
 ### Actions
 - We disscussed about how should we proceed about scenerios. 
-  *Determined three types of users: Ayşe Teyze, Cem Cemgil, Ece Ecevit.
+   * Determined three types of users: Ayşe Teyze, Cem Cemgil, Ece Ecevit.
 - Ayşe Teyze's Properties:
-  *Age is about 55-60. 
-  *Unregistered user
-  *Web user
-  *Lives in Nazilli, Aydın.
+   * Age is about 55-60. 
+   * Unregistered user
+   * Web user
+   * Lives in Nazilli, Aydın.
 - Ayşe Teyze's Rough Scenerio:
-  She is an middle age person. Her age is about 55-60. According to determined scenerio, after E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', '1900-1910'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations and comments for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers.
+   * She is an middle age person. Her age is about 55-60. According to determined scenerio, after E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', '1900-1910'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations and comments for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers.
 
 
 - Cem Cemgil's Properties:
-  *Age is about 55-60. 
-  *Unregistered user
-  *Web user
-  *Lives in Nazilli, Aydın.
+   * Age is about 55-60. 
+   * Unregistered user
+   * Web user
+   * Lives in Nazilli, Aydın.
 - Ayşe Teyze's Rough Scenerio:
-  She is an middle age person. Her age is about 55-60. According to determined scenerio, after E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', '1900-1910'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations and comments for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers.
+   * She is an middle age person. Her age is about 55-60. According to determined scenerio, after E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', '1900-1910'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations and comments for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers.
 
 
 
@@ -54,6 +54,12 @@ should be able to annotated.
 - Discuss about project plan and how detailed should it be.
 - Decided to change our online meeting platform from Skype to Hangouts in our communication plan.
 
+
+
+- Disscuss about where/what could user annotate.
+   * any text
+   * images
+   * Memory based location
 ### To-Do
 
 Who | What | Due Date
