@@ -64,8 +64,6 @@ should be able to annotated.
 
 Who | What | Due Date
 -----|------|-------
-Everyone | Read Annotations slide from piazza | 25.02.2018
-Everyone | Prepare a draft for the project plan | 24.02.2018-23.00
-[Akın](https://github.com/bounswe/bounswe2018group1/wiki/Ak%C4%B1n-%C4%B0lerle)| Revise profile page requirements | 
-[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) | Add Memory definition to the glossary | 24.02.2018-23.00
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) and [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Merge project plan drafts | 25.02.2018-23.59
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) ,[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) , [Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş) and [Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır) | Develop a scenerio for Ayşe Teyze with its Mockups | 04.03.2018 23.55
+[Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz) ,[Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle) and [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Develop a scenerio for Cem Cemgil with its Mockups | 04.03.2018 23.55
+[Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) ,[Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) and [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Develop a scenerio for Ece Ecevit | 04.03.2018 23.55
