@@ -16,6 +16,10 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 ![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/homepage_mockup.PNG?raw=true)
 
+* **Navigator Menu**
+
+![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.JPG?raw=true)
+
 * **Profile Page**
 
    * Before Editing
@@ -29,4 +33,3 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 * **Settings Page**
 
 ![Settings Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/setting_mockups.PNG?raw=true)
-
