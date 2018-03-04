@@ -18,7 +18,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Navigator Menu**
 
-![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.JPG?raw=true)
+![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.jpg?raw=true)
 
 * **Profile Page**
 
