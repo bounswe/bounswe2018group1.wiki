@@ -6,6 +6,10 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 ### Scenario #2 Mock-ups
 
+* **Register Page**
+
+![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/register_mobile_mockup.png?raw=true)
+
 * **Navigator Menu**
 
 ![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_1.jpg?raw=true)
