@@ -9,6 +9,11 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 * **Register Page**
 
 ![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/register_mobile_mockup.jpg)
+
+* **Home Page**
+
+![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/homepage_andorid_mockup.PNG)
+
 * **Navigator Menu**
 
 ![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_1.jpg?raw=true)
