@@ -2,7 +2,13 @@
 
 ## Ayşe Teyze
 
-Ayşe Teyze .....
+**Persona**
+
+Ayşe Teyze is an middle age person. Her age is about 55-60. She lives in Nazilli, Aydın. She enjoys living in Nazilli because she loves nature and hates big cities. She is interested in history. She likes reading book and watching movie.
+
+**Story**
+
+After E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild and she wants to learn more things about Alaşehir. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', 'Manisa'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers. 
 
 ## Cem Cemgil
 
