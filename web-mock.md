@@ -10,5 +10,5 @@
 * **Register and Login Page**
 ![Login and Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/register-login_mockup.jpeg?raw=true)
 
-* **Annotation Sample **
+* **Annotation Sample**
 ![Annotation Sample](https://github.com/bounswe/bounswe2018group1/blob/master/resources/annotation_mockup.jpeg?raw=true)
