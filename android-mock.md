@@ -8,8 +8,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Register Page**
 
-![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/register_mobile_mockup.png  | height=120 width=120) 
-
+![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/register_mobile_mockup.png)
 * **Navigator Menu**
 
 ![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_1.jpg?raw=true)
