@@ -2,7 +2,7 @@
 
 **Persona**
 
-Ayşe Teyze is an middle age person. Her age is about 55-60. She lives in Nazilli, Aydın. She enjoys living in Nazilli because she loves nature and hates big cities. She is interested in history. She likes reading book and watching movie.
+Ayşe Teyze is an middle age person. Her age is about 55-60. She lives in Nazilli, Aydın. She enjoys living in Nazilli because she loves nature and hates big cities. She is interested in history. She likes reading books and watching movies.
 
 **Story**
 
