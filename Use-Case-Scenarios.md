@@ -2,7 +2,7 @@
 
 ### Scenario 1
 
-Ayşe Teyze .......
+You can find mock-ups for our first scenario [here](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
 
 ### Scenario 2
 
