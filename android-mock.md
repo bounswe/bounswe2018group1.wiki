@@ -6,6 +6,10 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 ### Scenario #2 Mock-ups
 
+* **Navigator Menu**
+
+![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_1.jpg?raw=true)
+
 * **Profile Page**
 
 ![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio2_mockup.PNG?raw=true)
@@ -18,7 +22,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Navigator Menu**
 
-![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.jpg?raw=true)
+![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.jpg?raw=true)
 
 * **Profile Page**
 
@@ -29,6 +33,10 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
    * After Editing
 
 ![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio3_mockup.PNG?raw=true)
+
+* **Navigator Menu**
+
+![Navigator Menu](https://github.com/bounswe/bounswe2018group1/blob/master/resources/nav_menu_mockup_2.jpg?raw=true)
 
 * **Settings Page**
 
