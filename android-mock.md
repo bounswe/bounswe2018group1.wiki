@@ -24,7 +24,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Memory Page**
 
-![Memory Page](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/2%20-%20Screen%201.png)
+![Memory Page](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Memory%20Item.jpg)
 
 ### Scenario #3 Mock-ups
 
