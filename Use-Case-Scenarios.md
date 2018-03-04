@@ -20,7 +20,7 @@ After E-devlet announced the family trees, she looks at which villages their par
 
 **Story**
 
-In the determined scenerio, one student of him reads his blogs and suggests to register Living History project. He downloads this app to his Android smartphone. He registers and creates 2 memories which he has planned before to share his blog. He adds to his memories some tags. Unfortunately, he realizes he miswrote something. He clicks to navigator menu to reach profile page. Then selects his memory to edit.
+One student of him reads his blogs and suggests to register Living History project. He downloads this app to his Android smartphone. He registers and creates 2 memories which he has planned before to share his blog. He adds to his memories some tags. Unfortunately, he realizes he miswrote something. He clicks to navigator menu to reach profile page. Then selects his memory to edit.
 
 
 ## Ece Ecevit
