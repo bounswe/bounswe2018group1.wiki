@@ -2,7 +2,7 @@
 
 ### Scenario 1
 
-You can find mock-ups for our first scenario [here](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
+You can find mock-ups for our first scenario on the [web mock-ups](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
 
 ### Scenario 2
 
