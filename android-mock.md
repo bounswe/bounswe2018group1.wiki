@@ -2,6 +2,8 @@
 
 ### Scenario #1 Mock-ups
 
+You can find the mock-ups for our first scenario on the [web mock-ups page](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
+
 ### Scenario #2 Mock-ups
 
 ### Scenario #3 Mock-ups
@@ -12,8 +14,9 @@
 
 * **Profile Page**
 
-![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/1.1-Screen%201.png?raw=true)
+![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio_mockups.PNG?raw=true)
 
 * **Settings Page**
-![Settings Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/1.1-Settings%20Screen.png?raw=true)
+
+![Settings Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/setting_mockups.PNG?raw=true)
 
