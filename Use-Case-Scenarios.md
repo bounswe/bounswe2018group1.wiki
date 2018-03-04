@@ -1,5 +1,3 @@
-# Use Case Scenarios
-
 ## Ayşe Teyze
 
 **Persona**
