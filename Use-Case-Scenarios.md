@@ -11,11 +11,12 @@ After E-devlet announced the family trees, she looks at which villages their par
 ## Cem Cemgil
 
 **Persona**
+
 Cem Cemgil is a professor at Bogazici University. His age is about 45. He enjoys sharing old computer and technology staff and he writes his old memories in his blog about technologies and computer science. He is intested in these topics mostly. He even has collection of 80s computers disks to write codes. He tells stories about how programming codes were written once in cards on his lessons.
 
 **Story**
 
-One student of him reads his blogs and suggests to register Living History project. He downloads this app to his Android smartphone. He registers and creates 2 memories which he has planned before to share his blog. He adds to his memories some tags. Unfortunately, he realizes he miswrote something. He clicks to navigator menu to reach profile page. Then selects his memory to edit.
+One student of him reads his blogs and suggests to register Living History project. He downloads this app to his Android smartphone. He registers and creates 2 memories which he has planned before to share his blog about Netaş. He adds to his memories some tags. Unfortunately, he realizes he miswrote something. He clicks to navigator menu to reach profile page. Then selects his memory to edit.
 
 
 ## Ece Ecevit
