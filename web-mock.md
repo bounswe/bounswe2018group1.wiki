@@ -15,4 +15,4 @@
 
 * **Annotation Sample**
 
-![Annotation Sample](https://github.com/bounswe/bounswe2018group1/blob/master/resources/annotation_mockup.jpeg?raw=true)
+![Annotation Sample](https://github.com/bounswe/bounswe2018group1/blob/master/resources/annotation_mockup02.png)
