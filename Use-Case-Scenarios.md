@@ -11,12 +11,7 @@ After E-devlet announced the family trees, she looks at which villages their par
 ## Cem Cemgil
 
 **Persona**
-   * Age is about 45. 
-   * Unregistered user, soon wil be registered
-   * Android user
-   * Professor at Bogazici University.
-   * Has blog about technologies and computer science. He is intested in these topics mostly.
-   * Has collection such as 80s computers disks to write codes.
+Cem Cemgil is a professor at Bogazici University. His age is about 45. He enjoys sharing old computer and technology staff and he writes his old memories in his blog about technologies and computer science. He is intested in these topics mostly. He even has collection of 80s computers disks to write codes. He tells stories about how programming codes were written once in cards on his lessons.
 
 **Story**
 
