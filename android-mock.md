@@ -18,7 +18,13 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Profile Page**
 
+   * Before Editing
+
 ![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio_mockups.PNG?raw=true)
+
+   * After Editing
+
+![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio3_mockup.PNG?raw=true)
 
 * **Settings Page**
 
