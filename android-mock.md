@@ -6,6 +6,10 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 ### Scenario #2 Mock-ups
 
+* **Profile Page**
+
+![Profile Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/bio2_mockup.PNG?raw=true)
+
 ### Scenario #3 Mock-ups
 
 * **Home Page List View**
