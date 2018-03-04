@@ -33,7 +33,8 @@
 
 ### Milestones
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
-1. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
+2. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
+3. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
 
 ### Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
