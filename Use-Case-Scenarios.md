@@ -20,7 +20,7 @@ Ece is a student at Bogazici University-Pred department. She is 21 years old. Sh
 
 **Story**
 
-She was looking for and app to achieve this goal and found ours. She posts memories about mostly everything! She loves getting comments/likes.One day while she was hanging out on her phone, she opened the app.
+She was looking for and app to achieve this goal and found ours. She posts memories about mostly everything! She loves getting comments/likes. One day while she was hanging out on her phone, she opened the app.
 She immediately signed in and went to homepage. While she was cruising around the homepage
 she saw a popular post by a famous blogger which has a lot of likes. She thought she wanted to be famous just like her and she opened her profile page, she gave herself a better bio and a better name
-and now she is ready to be a famous blogger
+and now she is ready to be a famous blogger!
