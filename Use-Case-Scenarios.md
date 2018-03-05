@@ -6,28 +6,26 @@ Ayşe Teyze is an middle age person. Her age is about 55-60. She lives in Nazill
 
 **Story**
 
-After E-devlet announced the family trees, she looks at which villages their parents are coming from. Then, she learnt they lived in Alaşehir, Manisa once and share this information with her grandchild and she wants to learn more things about Alaşehir. Her grandchild suggests our app. Therefore, she meets Living History project. She enters the app on WEB, then searches with words 'Alaşehir', 'Manisa'. Our app returns some memories according to applied filter. She recognizes one memory from childhood and picks this memory. Afterwards, she reads some annotations for that particular memory. Then, she wants to create annotation about her recollection, however she cannot. It is asked to register from her. Finally, she registers. 
+After E-devlet announced the family trees, she looked from which villages their parents are coming. Then, she learnt they used to live in Alaşehir, Manisa and shared this information with her grandchild and then she wanted to find out more about Alaşehir. Her grandchild suggested her our app. That's how she came across the Living History project. She entered the app on WEB, then searched for words 'Alaşehir', 'Manisa'. Our app returned some memories according to applied filter. She recognized one memory from her childhood and picked this memory. Afterwards, she read some annotations for that particular memory. Then, she wanted to create annotation about her recollection of this memory, however she could not. It asked from her to register. As a final act, she registered.
 
 ## Cem Cemgil
 
 **Persona**
 
-Cem Cemgil is a professor at Bogazici University. His age is about 45. He enjoys sharing old computer and technology staff and he writes his old memories in his blog about technologies and computer science. He is intested in these topics mostly. He even has collection of 80s computers disks to write codes. He tells stories about how programming codes were written once in cards on his lessons.
+Cem Cemgil is a professor at Bogazici University. His is about 45 years old. He enjoys sharing old computer and technology stuff and he writes his old memories in his blog about technology and computer science. He is mostly interested in these topics. He even has a collection of 80's computer disks to write codes. He tells stories about how programming codes were once written in cards on his lectures.
 
 **Story**
 
-One student of him reads his blogs and suggests to register Living History project. He downloads this app to his Android smartphone. He registers and creates 2 memories which he has planned before to share his blog about Netaş. He adds to his memories some tags. Unfortunately, he realizes he miswrote something. He clicks to navigator menu to reach profile page. Then selects his memory to edit.
+One student of him read his blogs and suggested him to register to the Living History project. He downloaded the app to his Android smartphone. He registered and created 2 memories about Netaş which he had planned before to share on his blog. He added some tags to his memories. He realized that he unfortunately had some typo in it. He clicked to navigator menu to reach his profile page, then selected his memory to edit it.
 
 
 ## Ece Ecevit
 
 **Persona**
 
-Ece is a student at Bogazici University-Pred department. She is 21 years old. She enjoys living in Istanbul because it's such an amazing city. Every weekend she visits new attractions around Istanbul. She enjoys taking pictures and cycling. She'd love to be a blogger/influencer someday.
+Ece is a student at Bogazici University-Pred department. She is 21 years old. She enjoys living in Istanbul because she finds it to be such an amazing city. Every weekend she visits new attractions around Istanbul. She enjoys taking pictures and cycling. She would love to be a blogger/influencer someday.
 
 **Story**
 
-She was looking for and app to achieve this goal and found ours. She posts memories about mostly everything! She loves getting comments/likes. One day while she was hanging out on her phone, she opened the app.
-She immediately signed in and went to homepage. While she was cruising around the homepage
-she saw a popular post by a famous blogger which has a lot of likes. She thought she wanted to be famous just like her and she opened her profile page, she gave herself a better bio and a better name
-and now she is ready to be a famous blogger!
+She was looking for an app to achieve the goal mentioned above, and found ours. She posted memories about mostly everything! She loves getting comments/likes. One day while hanging out on her phone, she opened the app.
+She immediately signed in and went to homepage. While cruising around the homepage she saw a popular post by a famous blogger which had a lot of likes. She thought she wanted to be famous just like her. She opened her profile page and gave herself a better bio and a better name, and now that it was time for her to be a famous blogger!
