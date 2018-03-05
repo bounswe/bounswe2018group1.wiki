@@ -21,6 +21,6 @@
 * Finalize user scenarios.
 * Review login&search page, sorting criteria, memory upload attributes.
 * Think about the resolution issue regarding different phones&screens.
-* Discuss new proposals & ideas about the application.
+* Discuss new proposals & ideas about the project.
 * Hate mondays.
 * Choose next week's director.
