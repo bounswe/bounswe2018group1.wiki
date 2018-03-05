@@ -18,6 +18,5 @@
    * Conventions, uses software engineering conventions.
    * This includes, the formal requirements, user personas, and use cases.
 * Make sure wiki page is up-to-date and all information is there and easily accessible. All research, requirements, meeting notes, plan, conventions, and issues should be in good order and tracked.
-* Finalize the 3 user scenarios.
 * Hate mondays.
 * Choose next week's director.
