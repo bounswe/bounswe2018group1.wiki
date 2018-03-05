@@ -22,5 +22,6 @@
 * Review login&search page, sorting criteria, memory upload attributes.
 * Think about the resolution issue regarding different phones&screens.
 * Discuss new proposals & ideas about the project.
+* Review Readme
 * Hate mondays.
 * Choose next week's director.
