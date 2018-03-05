@@ -14,7 +14,7 @@
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
 * [Project Plan](https://github.com/bounswe/bounswe2018group1/wiki/Project-Plan)
-* [Use Case Scenarios](https://github.com/bounswe/bounswe2018group1/wiki/Use-Case-Scenarios)
+* [User Case Scenarios](https://github.com/bounswe/bounswe2018group1/wiki/Use-Case-Scenarios)
 * Mock-Ups
    * [Web](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
    * [Android](https://github.com/bounswe/bounswe2018group1/wiki/android-mock)
