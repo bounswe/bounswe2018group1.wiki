@@ -3,7 +3,7 @@
 ### Details
 * **Date**: 05.03.2018
 * **Time**: 19.00 - 20.00 (?)
-* **Location**: BM A5 (?)
+* **Location**: BM A4
 
 ### Attendees (???)
 
