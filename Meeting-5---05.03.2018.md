@@ -5,8 +5,7 @@
 * **Time**: 19.00 - 20.00 (?)
 * **Location**: BM A5 (?)
 
-### Attendees
-
+### Attendees (???)
 
 ### Agenda
 
