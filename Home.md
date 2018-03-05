@@ -20,6 +20,7 @@
 1. [Online Meeting 2 - 24.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-2---24.02.2018)
 1. [Meeting 4 - 26.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-4-26.02.2018)
 1. [Online Meeting 3 - 03.03.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-3---03.03.2018)
+1. [Meeting 5 - 05.03.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-5---05.03.2018)
 
 
 ### Project
