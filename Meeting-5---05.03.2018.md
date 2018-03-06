@@ -45,8 +45,8 @@
 
 Who | What | Due Date
 -----|------|-------
-[Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle), [Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz) and [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit and renew date&location filters for Android | 11.03.2018
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) and [Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) | Edit and renew date&location filters for web | 11.03.2018
-[Halil](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır) | Revise the requirements | 11.03.2018
-[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Revise the project plan | 11.03.2018
-[Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) and [Öncel](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş) | Rework the acceptance criteria | 11.03.2018
+[Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle), [Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz) and [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Edit and renew date&location filters for Android | 09.03.2018
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) and [Hatice](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit) | Edit and renew date&location filters for web | 09.03.2018
+[Halil](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır) | Revise the requirements | 09.03.2018
+[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin) | Revise the project plan | 09.03.2018
+[Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) and [Öncel](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş) | Rework the acceptance criteria | 09.03.2018
