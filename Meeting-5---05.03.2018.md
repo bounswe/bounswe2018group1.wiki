@@ -41,7 +41,8 @@
 * Talked about annotation formats and how to present them to users.
 * Some innovative ideas about the project are discussed. Decided to look into more in further weeks.
 * Reviewed the requirements, user case stories and the group wiki page.
-* Next week's director is going to be Cemal Aytekin.
+* Next week's director is going to be [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin).
+
 
 Who | What | Due Date
 -----|------|-------
