@@ -7,7 +7,7 @@
 
 * **Search Results Page for Unregistered User**
 
-![Search Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/search_mockup.jpeg?raw=true)
+![Search Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/web_search_mockup.png?raw=true)
 
 * **Register and Login Page**
 
