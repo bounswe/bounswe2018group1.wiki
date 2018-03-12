@@ -1,3 +1,4 @@
+[//]: # (id=1)
 ## Ayşe Teyze
 
 **Persona**
@@ -12,6 +13,7 @@ After E-devlet announced the family trees, she looked from which villages their 
 
 As a middle aged person, I want to search for memories, view memories and annotations, add annotations to memories so that I can find out more about my ancestral history.
 
+[//]: # (id=2)
 ## Cem Cemgil
 
 **Persona**
@@ -26,6 +28,7 @@ One student of him read his blogs and suggested him to register to the Living Hi
 
 As a professor and a computer geek I want to register, create memories with tags, edit memories from my profile page so that I can share my computer related knowledge with other people without any errors.
 
+[//]: # (id=3)
 ## Ece Ecevit
 
 **Persona**
