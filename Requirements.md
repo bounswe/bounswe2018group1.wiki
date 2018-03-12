@@ -4,13 +4,13 @@
 * **Admin**: A person who can manage other users' sharing and memories on the system.
 
 * **Unregistered User**: A person who anonymously viewing and searching memories, but can't do any editing.
-* **Registered User**: A person who has an account, can share memories and can see others' profiles.
+* **Registered User**: A person who has an account, can share memories and can see others' profile pages.
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
-* **Username**: A specific handle that is uniqe for each registered user.
+* **Username**: A specific handle that is unique for each registered user.
 * **Password**: A specific sequence of characters that will allow registered users to access to the system.
-* **Memory**: Memory is the way users share a post in our app/website. It can contain images, video, texts and it has a specific time and a location.
+* **Memory**: Memory is the way users share a post in our app/website. It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
 * **Story**: Text explanation of the memory.
-* **Profile Page**: A page that is unique to each user where user can see memories shared by the owner of that profile page.
+* **Profile Page**: A page that is unique to each user where users can see the memories shared by the owner of that profile page.
 
 ## 1.Functional Requirements
 	
@@ -43,7 +43,7 @@
    * **1.1.3.1.** Users shall be able to add location information to memories.
       * **1.1.3.1.1.** Location shall be able to have map support. 
    * **1.1.3.2.** Users shall be able to add time information to memories.
-      * **1.1.3.2.1.** Time information shall be able to contain the date of the memory.
+      * **1.1.3.2.1.** Time information shall be able to contain the date or the time interval of the memory.
       * **1.1.3.2.2.** Time information shall be able to contain the date that the memory is added to the system.
    * **1.1.3.3.** Users shall be able to add photos to memories.
    * **1.1.3.4.** Users shall be able to add audio to memories.
@@ -85,7 +85,6 @@
       * **1.2.1.1.1.** Recommendations shall be based on likes.
       * **1.2.1.1.2.** Recommendations shall be based on location.
       * **1.2.1.1.3.** Recommendations shall be based on tags.
-      * **1.2.1.1.3.** Recommendations shall be based on tags.
       * **1.2.1.1.4.** Recommendations shall be based on the date of the memory.
       * **1.2.1.1.5.** Recommendations shall be based on the story text itself.
 
@@ -97,7 +96,7 @@
    * **2.1.1.** Database system shall be protected.
    * **2.1.2.** Privacy of user data shall be protected.
    * **2.1.3.** Passwords shall be at least 8 characters long and contain at least one number and one letter.
-   * **2.1.4.** Passwords shall be stored in encrypted format.
+   * **2.1.4.** Passwords shall be stored in hashed format.
 
 * **2.2 Availability**
    * **2.2.1.** The application is expected to have a web and mobile (Android) client.
@@ -108,4 +107,4 @@
    * **2.3.1.** The W3C Web Annotation Data Model shall be used to annotate items.
 
 * **2.4 Performance**
-   * **2.4.1** The system should be able to respond to requests within 3 second with at least 16 mbit internet speed.
+   * **2.4.1** The system should be able to respond to requests within 3 seconds with at least 16 mbit internet speed.
