@@ -31,6 +31,8 @@
 1. [Meeting 4 - 26.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-4-26.02.2018)
     1. [Online Meeting 3](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-3---03.03.2018)
 1. [Meeting 5 - 05.03.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-5---05.03.2018)
+1. [Meeting 6 - 12.03.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-6---12.03.2018)
+
 
 ### Milestones
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
