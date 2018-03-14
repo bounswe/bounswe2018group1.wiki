@@ -9,3 +9,11 @@
 * Cemal Aytekin
 * Öncel Keles
 ## Details
+* Customer shall be able to choose the time resolution. (e.g. 80's or May'89)
+* Importance of posting time should be very low.
+* Users shall be able to annotate
+  * photograph to photograph
+  * text to photo
+  * photo to text
+* Users shall be able to use links instead of photos.
+* Users shall be able to add multiple locations to a memory and there should be such a thing as Global Location for memories that don't have a specific location.
