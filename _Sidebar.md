@@ -19,9 +19,9 @@
    * [Web](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
    * [Android](https://github.com/bounswe/bounswe2018group1/wiki/android-mock)
 * Diagrams
-   * Class Diagram
-   * Sequence Diagram
-   * Use Case Diagram
+   * [Class Diagram](https://github.com/bounswe/bounswe2018group1/wiki/class-diagram)
+   * [Sequence Diagram](https://github.com/bounswe/bounswe2018group1/wiki/sequence-diagram)
+   * [Use Case Diagram](https://github.com/bounswe/bounswe2018group1/wiki/use-case-diagram)
 
 ### Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
