@@ -50,10 +50,10 @@
 * [Gun Chart-1](https://www.smartdraw.com/gantt-chart/gantt-chart-software.htm)
 * [Gun Chart-2](https://www.smartsheet.com/gantt-chart-software)
 * [Requirement Guide](http://www.wiki-zero.com/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvUmVxdWlyZW1lbnQ)
-* [Diagram](https://www.lucidchart.com/)
 
 ### Guide
 * [Issue Format](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
 * [GitHub Guides](https://guides.github.com/)
 * [ProjectLibre](http://adte.ca/pdf/ProjectLibre.pdf)
 * [ProjectLibre (video)](https://www.youtube.com/watch?v=oiVnWX-J5Mo)
+* [Diagram](https://www.lucidchart.com/)
