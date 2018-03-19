@@ -35,7 +35,7 @@
    * Edit Comment
    * Delete Media (Image)
 * We decided to use [lucidchart](https://www.lucidchart.com) for Sequence Diagrams and Use Case Diagram
-* Next weeks director will be Deniz Etkar
+* Next week's director will be Deniz Etkar
 
 Who | What | Due Date
 -----|------|-------
