@@ -1,3 +1,3 @@
-![Class Diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/ClassDiagram.png?raw=true)
+![Class Diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/class_diagram.png?raw=true)
 
-You can download [Class diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/ClassDiagram.png) in here. 
+You can download [Class diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/class_diagram.png) in here. 
