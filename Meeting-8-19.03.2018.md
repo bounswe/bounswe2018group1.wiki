@@ -44,4 +44,4 @@ Deniz Etkar|Create Memory Sequence Diagram|23.03.2018
 Volkan Yılmaz|Add Annotation Sequence Diagram|23.03.2018
 Halil Samed Çıldır|Edit Comment and Delete Media(Image) Sequence Diagrams|23.03.2018
 Ahmet Yasin Alp, Akın İlerle|Use Case Diagram|23.03.2018
-Ece Ata, Cemal Aytekin|Revision of Class Diagram|23.03.2018
+Ece Ata, Cemal Aytekin, Hatice Melike Ecevit|Revision of Class Diagram|23.03.2018
