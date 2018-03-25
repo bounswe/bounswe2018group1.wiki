@@ -27,7 +27,7 @@
 
 Who | What | Due Date
 -----|------|-------
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) ,[Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)| Edit class diagram | 25.03.2018 23.55
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata), [Cemal](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)| Edit class diagram | 25.03.2018 23.55
 [Volkan](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)| Edit annotation sequence diagram | 25.03.2018 23.55
 [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar) | Edit create memory sequence diagram| 25.03.2018 23.55
 [Samed](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır) | Create Edit Comment and Delete Media(Image) Sequence Diagrams | 25.03.2018 23.55
