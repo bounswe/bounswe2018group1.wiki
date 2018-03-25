@@ -12,9 +12,9 @@ User is now logged in his/her account.
 ### Actor: 
 Registered User
 ### Preconditions: 
-User must have an active account and is logged out.
+User must have an active account and is logged in.
 ### Postconditions: 
-User is now logged in his/her account.
+User has now created a new memory.
 ![Create Memory Sequence Diagram](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/create_memory_SD.png)
 
 
