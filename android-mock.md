@@ -52,4 +52,4 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Settings Page**
 
-![Settings Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/1.1-Settings%20Screen.png?raw=true)
+![Settings Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/1.1-Settings.jpg?raw=true)
