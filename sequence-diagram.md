@@ -40,3 +40,15 @@ User is now edited the comment.
 ![Edit Comment Sequence Diagram](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/Edit%20Comment%20Sequence%20Diagram.png)
 
 You can download [from here](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/Edit%20Comment%20Sequence%20Diagram.png) in here. 
+
+
+# Delete Image Sequence Diagram
+### Actor: 
+Registered User
+### Preconditions: 
+User must have an active account and should have access to delete image.
+### Postconditions: 
+User is now deleted the image from the memory.
+![Delete Image Sequence Diagram](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sequence_diagram.png)
+
+You can download [from here](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sequence_diagram.png) in here. 
