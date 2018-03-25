@@ -45,7 +45,7 @@
    * Search Page
    * Settings Page
 
-![mocups design](https://github.com/bounswe/bounswe2018group1/blob/master/resources/mockups-design.jpeg?raw=true)
+![mocups design](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/mockups-design.jpeg?raw=true)
 * We discuss about our milestones and decided to determine more.
 * We analyzed our high level Project Plan. 
 * Next week director will be Öncel Keleş.
@@ -62,7 +62,6 @@ Who | What | Due Date
 [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/) | Create mock-up for Settings Page| 4.03.2018
 [Halil Samed](https://github.com/bounswe/bounswe2018group1/wiki/) | Edit our milestones page| 4.03.2018
 Everyone | Search an application for designing our mock-ups | 27.02.2018
-
 
 
 
