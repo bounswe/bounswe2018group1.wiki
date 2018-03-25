@@ -14,5 +14,5 @@ Registered User
 User must have an active account and is logged out.
 ### Postconditions: 
 User is now logged in his/her account.
-![Login Sequence Diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Sequence_Diagrams/login_sequence_diagram.png)
+![Login Sequence Diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Sequence_Diagrams/sequence_diagram_login.png)
 
