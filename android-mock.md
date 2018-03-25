@@ -12,7 +12,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Home Page**
 
-![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/mobil_login_mockup.png?raw=true)
+![Home Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/homepage_andorid_mockup.PNG?raw=true)
 
 * **Navigator Menu**
 
