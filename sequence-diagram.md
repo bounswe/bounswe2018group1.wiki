@@ -26,3 +26,5 @@ User must have an active account and find a memory item.
 ### Postconditions: 
 User is now added annotation in someone's memory item.
 ![Annotation Sequence Diagram](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Sequence_Diagrams/annotation_sequence_diagram.png)
+
+You can download [from here](https://github.com/bounswe/bounswe2018group1/raw/master/resources/Sequence_Diagrams/annotation_sequence_diagram.png) in here. 
