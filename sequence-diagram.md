@@ -49,6 +49,6 @@ Registered User
 User must have an active account and should have access to delete image.
 ### Postconditions: 
 User is now deleted the image from the memory.
-![Delete Image Sequence Diagram](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sequence_diagram.png)
+![Delete Image Sequence Diagram](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sd.png)
 
-You can download [from here](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sequence_diagram.png) in here. 
+You can download [from here](https://raw.githubusercontent.com/bounswe/bounswe2018group1/master/resources/Sequence_Diagrams/delete_image_sd.png) in here. 
