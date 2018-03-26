@@ -16,5 +16,7 @@
 * Deniz Etkar
 
 ### Agenda
-* Discuss about design patterns and pick an appropriate one for our project.
-* more incoming after the class hours...
+* Identify all of the system features.
+* Come up with use cases where combination of system features used are relevant.
+* Discuss about input and output relations in each use case.
+* Itemize each step with realistic input and output expectations.
