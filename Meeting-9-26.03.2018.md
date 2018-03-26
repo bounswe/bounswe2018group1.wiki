@@ -41,7 +41,7 @@
    * Like
 * We discussed about the format to be used in the test cases.
 * We chose alternative names for our application.
-* Next week's director will be ???
+* Next week's director will be Ece Ata.
 
 Who | What | Due Date
 -----|------|-------
