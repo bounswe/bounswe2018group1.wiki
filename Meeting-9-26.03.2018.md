@@ -17,3 +17,4 @@
 
 ### Agenda
 * Discuss about design patterns and pick an appropriate one for our project.
+* more incoming after the class hours...
