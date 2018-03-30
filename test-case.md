@@ -58,6 +58,35 @@ Step #3 | Finish creating a memory | Users click done button | New memory shows 
 
 ***
 
+## TestCase ID: LIKE
+
+* Test Priority: Medium
+
+* Test Scenario: User wants to like a memory.
+
+* Test Purpose: To like a memory.
+
+* Designed by: Ece Ata
+
+* Design date: 30/03/2018
+
+* Executed by: -
+
+* Execution date: -
+
+* Related Requirements: 1.1.2.6.
+
+* Preconditions: User is logged in to the account.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | Like a memory | Users click the like memory button | Name of the liker is shown at memory| |
+
+* Postcondition: Liker is shown at the bottom of a memory.
+
+***
+
 ## TestCase ID: 
 
 * Test Priority: ---
