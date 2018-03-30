@@ -27,6 +27,37 @@ Step #3 | Finish editing the memory. | User clicks save changes button of the ed
 
 ***
 
+## TestCase ID: CREATE_MEMORY
+
+* Test Priority: High
+
+* Test Scenario: User wants to create a new memory.
+
+* Test Purpose: To create a memory.
+
+* Designed by: Ece Ata
+
+* Design date: 30/03/2018
+
+* Executed by: -
+
+* Execution date: -
+
+* Related Requirements: 1.1.2.2. and 1.1.3.
+
+* Preconditions: User is logged in to the account.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | Start creating a memory | Users click the add memory button | New memory page is opened | |
+Step #2 | Add any class of memory | Users add all instance of a memory | All instance are added | |
+Step #3 | Finish creating a memory | Users click done button | New memory shows at the main page | 
+
+* Postcondition: New memory show to all users.
+
+***
+
 ## TestCase ID: 
 
 * Test Priority: ---
