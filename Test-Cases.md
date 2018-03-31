@@ -209,6 +209,64 @@ Step #2 | User presses the log out button | Log out button | User will log out f
 
 * Postcondition: ---
 ***
+
+## TestCase ID: Sign_Up
+* Test Priority: High
+
+* Test Scenario: User wants to sign up
+
+* Test Purpose: To see if users are be able to sign up
+
+* Designed by: Ahmet Yasin Alp
+
+* Design date: 31.03.2018
+
+* Executed by: N/A
+
+* Execution date: N/A
+
+* Related Requirements: 1.1.1.1
+
+* Preconditions: N/A
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User presses to sign up button | Sign up button | Sign up page will open | - |
+Step #2 | User fill sign up form | Username, password and e-mail address | - | - |
+Step #3 | User presses to register button | Register button | Confirmation massage will be shown and user will be redirected to main page | - |
+
+* Postcondition: User will be able to sign with username and password
+
+## TestCase ID: Sign_In
+* Test Priority: High
+
+* Test Scenario: User wants to sign in
+
+* Test Purpose: To see if users are be able to sign in
+
+* Designed by: Ahmet Yasin Alp
+
+* Design date: 31.03.2018
+
+* Executed by: N/A
+
+* Execution date: N/A
+
+* Related Requirements: 1.1.2
+
+* Preconditions: User must be registered before the sign in
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User presses to sign in button | Sign in button | Sign in page will open | - |
+Step #2 | User fill username and password fields | Username and password | - | - |
+Step #3 | User presses to sign in button | Sign in button | User will be redirected to main page | - |
+
+* Postcondition: User will be able see his/her main page
+
+***
 ## TestCase ID: 
 * Test Priority: ---
 
