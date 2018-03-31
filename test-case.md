@@ -114,7 +114,7 @@ Step #1 | User wants to see privacy settings link | Link in the right corner of 
 Step #2 | User wants to see privacy settings | 'Privacy Settings ' button | Profile Options page will be shown | --- |
 Step #3 | User will change his/her password | Change password button | Change password page is shown | --- |
 Step #3 | User will enter his/her previous password | previous password = "<previous_password>" | --- | --- |
-Step #3 | User will enter his/her new password twice | new password = "<ew_password>" | --- | --- |
+Step #3 | User will enter his/her new password twice | new password = "<new_password>" | --- | --- |
 Step #3 | User will complete the process | Change button | The password has been updated | --- |
 
 * Postcondition: Password has been updated
