@@ -119,6 +119,39 @@ Step #3 | User will complete the process | Change button | The password has been
 
 * Postcondition: Password has been updated
 
+***
+
+## TestCase ID: EDIT BIO
+
+* Test Priority: Medium
+
+* Test Scenario: User wants to edit her/his bio.
+
+* Test Purpose: Editing user bio.
+
+* Designed by: Mr. Keleş
+
+* Design date: 31.03.2018
+
+* Executed by: -
+
+* Execution date: TBD
+
+* Related Requirements: 1.1.6.1.4.
+
+* Preconditions: User must have a registered account and logged in.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User opens profile page | User clicks profile page button | Profile page opens up | Actual Output #1|
+Step #2 | User wants to open edit bio page | User clicks on edit bio | Edit bio page opens up | Actual Output #2|
+Step #3 | User wants to change/edit his/her bio | User makes change in bio textbox and clicks save | User profile page with the new edited bio is displayed | Actual Output #3|
+
+* Postcondition: User bio is changed
+
+***
+
 ## TestCase ID: 
 
 * Test Priority: ---
