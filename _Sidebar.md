@@ -22,7 +22,7 @@
    * [Class Diagram](https://github.com/bounswe/bounswe2018group1/wiki/class-diagram)
    * [Sequence Diagram](https://github.com/bounswe/bounswe2018group1/wiki/sequence-diagram)
    * [Use Case Diagram](https://github.com/bounswe/bounswe2018group1/wiki/use-case-diagram)
-* [Test Cases](https://github.com/bounswe/bounswe2018group1/wiki/test-case)
+* [Test Cases](https://github.com/bounswe/bounswe2018group1/wiki/Test-Cases)
 ### Customer Meetings
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
 * [Customer Meeting #2](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-2-22.02.2018)
