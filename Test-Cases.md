@@ -181,6 +181,34 @@ Step #3 | User selects the filter type that he/she wants to filter by | Selected
 
 * Postcondition: In the filtered memory page, memories will be sorted in terms of popularity.
 ***
+## TestCase ID: LOG_OUT
+* Test Priority: 	Low
+
+* Test Scenario: User wants to log out from the application
+
+Test Purpose: To let user log out from the app.
+
+* Designed by: Hatice Melike Ecevit
+
+* Design date: 31.03.2018
+
+* Executed by:
+
+* Execution date:
+
+* Related Requirements: ---
+
+* Preconditions: ---
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 |  User wants to log out from the app | Log out button | - |-|
+Step #2 | User presses the log out button | Log out button | User will log out from the app | -|
+
+
+* Postcondition: ---
+***
 ## TestCase ID: 
 * Test Priority: ---
 
