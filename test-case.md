@@ -87,6 +87,38 @@ Step #1 | Like a memory | Users click the like memory button | Name of the liker
 
 ***
 
+## TestCase ID: CHANGE PASSWORD
+
+* Test Priority: HIGH
+
+* Test Scenario: User wants to change his/her password.
+
+* Test Purpose: Changing password
+
+* Designed by: Cemal Aytekin
+
+* Design date: 31.03.2018
+
+* Executed by: -
+
+* Execution date: -
+
+* Related Requirements: 1.1.2.4.
+
+* Preconditions: User is logged in to the account.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User wants to see privacy settings link | Link in the right corner of the page with his/her name on it | Expected Data #1 | Actual Output #1|
+Step #2 | User wants to see privacy settings | 'Privacy Settings ' button | Profile Options page will be shown | --- |
+Step #3 | User will change his/her password | Change password button | Change password page is shown | --- |
+Step #3 | User will enter his/her previous password | previous password = "<previous_password>" | --- | --- |
+Step #3 | User will enter his/her new password twice | new password = "<ew_password>" | --- | --- |
+Step #3 | User will complete the process | Change button | The password has been updated | --- |
+
+* Postcondition: Password has been updated
+
 ## TestCase ID: 
 
 * Test Priority: ---
