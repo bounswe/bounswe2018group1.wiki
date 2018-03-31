@@ -70,6 +70,7 @@
       * **1.1.6.1.1.** Users shall be able to see their posted memories in their profile pages.
       * **1.1.6.1.2.** Users should be able to edit his/her memories in their profile pages.
       * **1.1.6.1.3.** Users should be able to delete his/her memories in their profile pages.
+      * **1.1.6.1.4.** Users should be able to edit his/her bio in their profile pages.
    * **1.1.6.2. Other user's profile pages**
       * **1.1.6.2.1.** Users shall be able to see the memories other users posted in their profile page.
 
