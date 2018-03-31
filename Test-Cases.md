@@ -152,8 +152,36 @@ Step #3 | User wants to change/edit his/her bio | User makes change in bio textb
 
 ***
 
-## TestCase ID: 
+## TestCase ID: SEARCH_BY_FILTERS
 
+* Test Priority: Medium
+
+* Test Scenario: User wants to search by filtering.
+
+* Test Purpose: To see if a user can search by filters
+
+* Designed by: Hatice Melike Ecevit
+
+* Design date: 31.03.2018
+
+* Executed by:-
+
+* Execution date:-
+
+* Related Requirements: 1.1.4.
+
+* Preconditions: ---
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User wants to search with a filter | Search area  | Cursor will be on the search area | ---|
+Step #2 | User starts to type some filters | Keywords that has been written by the user | - | ---|
+Step #3 | User selects the filter type that he/she wants to filter by | Selected filter | Filtered timeline will be shown to user | ---|
+
+* Postcondition: In the filtered memory page, memories will be sorted in terms of popularity.
+***
+## TestCase ID: 
 * Test Priority: ---
 
 * Test Scenario: ---
