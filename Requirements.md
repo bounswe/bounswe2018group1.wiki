@@ -30,14 +30,15 @@
 
 * **1.1.2. Registered Users**
    * **1.1.2.1.** Registered users shall be able to login.
-   * **1.1.2.2.** Registered users shall be able to share memories.
-   * **1.1.2.3.** Registered users shall be able to search in memories.
-   * **1.1.2.4.** Registered users shall be able to change his/her password and e-mail.
-   * **1.1.2.5.** Registered users shall be able to leave a comment to a memory.
-   * **1.1.2.6.** Registered users shall be able to like a memory.
-   * **1.1.2.7.** Registered users shall be able to see a list of his/her memories in their profile page.
-   * **1.1.2.8.** Registered users shall be able to add annotations to the memories.
-   * **1.1.2.9.** Registered users shall be able to see a list of memories that he/she liked.
+   * **1.1.2.2.** Registered users shall be able to logout.
+   * **1.1.2.3.** Registered users shall be able to share memories.
+   * **1.1.2.4.** Registered users shall be able to search in memories.
+   * **1.1.2.5.** Registered users shall be able to change his/her password and e-mail.
+   * **1.1.2.6.** Registered users shall be able to leave a comment to a memory.
+   * **1.1.2.7.** Registered users shall be able to like a memory.
+   * **1.1.2.8.** Registered users shall be able to see a list of his/her memories in their profile page.
+   * **1.1.2.9.** Registered users shall be able to add annotations to the memories.
+   * **1.1.2.10.** Registered users shall be able to see a list of memories that he/she liked.
 
 * **1.1.3. Memory Features**
    * **1.1.3.1.** Users shall be able to add location information to memories.
