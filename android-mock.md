@@ -8,7 +8,7 @@ You can find the mock-ups for our first scenario on the [web mock-ups page](http
 
 * **Register Page**
 
-![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/mobil_login_mockup.png)
+![Register Page](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Android_Mockups/mobil_login_mockup.png)
 
 * **Home Page**
 
