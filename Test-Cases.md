@@ -186,19 +186,19 @@ Step #3 | User selects the filter type that he/she wants to filter by | Selected
 
 * Test Scenario: User wants to log out from the application
 
-Test Purpose: To let user log out from the app.
+* Test Purpose: To let user log out from the app.
 
 * Designed by: Hatice Melike Ecevit
 
 * Design date: 31.03.2018
 
-* Executed by:
+* Executed by:-
 
-* Execution date:
+* Execution date:-
 
-* Related Requirements: ---
+* Related Requirements: 1.1.2.2.
 
-* Preconditions: ---
+* Preconditions: User needs to be logged in.
 
 
 Step | Test Step | Test Data | Expected Data | Actual Output
