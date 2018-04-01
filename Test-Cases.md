@@ -274,7 +274,7 @@ Step #3 | User presses to sign in button | Sign in button | User will be redirec
 
 * Test Scenario: User wants to see recommended memories
 
-* Test Purpose: In order to see recommendation system works
+* Test Purpose: In order to check whether recommendation system works or not
 
 * Designed by: Volkan YILMAZ
 
