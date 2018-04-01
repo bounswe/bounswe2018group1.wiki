@@ -210,7 +210,7 @@ Step #2 | User presses the log out button | Log out button | User will log out f
 * Postcondition: ---
 ***
 
-## TestCase ID: Sign_Up
+## TestCase ID: SIGN_UP
 * Test Priority: High
 
 * Test Scenario: User wants to sign up
@@ -238,7 +238,7 @@ Step #3 | User presses to register button | Register button | Confirmation massa
 
 * Postcondition: User will be able to sign with username and password
 
-## TestCase ID: Sign_In
+## TestCase ID: SIGN_IN
 * Test Priority: High
 
 * Test Scenario: User wants to sign in
