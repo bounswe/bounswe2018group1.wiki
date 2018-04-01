@@ -280,9 +280,9 @@ Step #3 | User presses to sign in button | Sign in button | User will be redirec
 
 * Design date: 01.04.2018
 
-* Executed by: -
+* Executed by: N/A
 
-* Execution date: TBD
+* Execution date: N/A
 
 * Related Requirements: 1.2.1.
 
@@ -291,8 +291,8 @@ Step #3 | User presses to sign in button | Sign in button | User will be redirec
 
 Step | Test Step | Test Data | Expected Data | Actual Output
 -----|------|-------|-----|------
-Step #1 | User starts to display recommended memories| User clicks lists button in Nav Menu | Flowing page opens up | --- |
-Step #2 | User wanders through memories | User swipes up on the screen | New recommended memories are loaded and displayed | --- |
+Step #1 | User presses lists button in Nav Menu | Lists button in Nav Menu | Flowing page opens up and some recommended memories are loaded and displayed  | --- |
+Step #2 | User swipes up on the screen | Swiping up action | New recommended memories are loaded and displayed | --- |
 
 
 * Postcondition: In the flowing memories page, memories will be sorted in terms of recommendation algorithm
