@@ -324,7 +324,7 @@ Step | Test Step | Test Data | Expected Data | Actual Output
 -----|------|-------|-----|------
 Step #1 | Open a memory  | Click or tap on a memory in the main feed | Detailed memory page is opened | |
 Step #2 | Go to the comments section | Scroll to the comments section | Comments on the memory is shown | |
-Step #3 | Start creating a comment | Click or tap on new comment box. | Keyboard appears | |
+Step #3 | Start creating a comment | Click or tap on new comment box. | Keyboard appears (on mobile) | |
 Step #4 | Write a comment | Type a comment | The comment is shown on the screen | |
 Step #5 | Finish writing the comment | Click or tap on send button | A confirmation appears and the comment is now listed with other comments | |
 
