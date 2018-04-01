@@ -267,6 +267,39 @@ Step #3 | User presses to sign in button | Sign in button | User will be redirec
 * Postcondition: User will be able see his/her main page
 
 ***
+
+## TestCase ID: DISPLAY RECOMMENDED MEMORY
+
+* Test Priority: Medium
+
+* Test Scenario: User wants to see recommended memories
+
+* Test Purpose: In order to see recommendation system works
+
+* Designed by: Volkan YILMAZ
+
+* Design date: 01.04.2018
+
+* Executed by: -
+
+* Execution date: TBD
+
+* Related Requirements: 1.2.1.
+
+* Preconditions: User must have a registered account and logged in.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | User starts to display recommended memories| User clicks lists button in Nav Menu | Flowing page opens up | --- |
+Step #2 | User wanders through memories | User swipes up on the screen | New recommended memories are loaded and displayed | --- |
+
+
+* Postcondition: In the flowing memories page, memories will be sorted in terms of recommendation algorithm
+
+***
+
+
 ## TestCase ID: 
 * Test Priority: ---
 
