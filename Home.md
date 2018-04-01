@@ -38,7 +38,7 @@
 * Mock-Ups:
    * [Web](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
    * [Android](https://github.com/bounswe/bounswe2018group1/wiki/android-mock)
-
+* [Test Cases](https://github.com/bounswe/bounswe2018group1/wiki/Test-Cases)
 
 ### Milestones
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
