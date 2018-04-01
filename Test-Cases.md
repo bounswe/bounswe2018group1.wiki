@@ -243,7 +243,7 @@ Step #3 | User presses to register button | Register button | Confirmation massa
 
 * Test Scenario: User wants to sign in
 
-* Test Purpose: To see if users are be able to sign in
+* Test Purpose: To see if users are able to sign in
 
 * Designed by: Ahmet Yasin Alp
 
@@ -264,7 +264,7 @@ Step #1 | User presses to sign in button | Sign in button | Sign in page will op
 Step #2 | User fill username and password fields | Username and password | - | - |
 Step #3 | User presses to sign in button | Sign in button | User will be redirected to main page | - |
 
-* Postcondition: User will be able see his/her main page
+* Postcondition: User will be able to see his/her main page
 
 ***
 
@@ -296,6 +296,39 @@ Step #2 | User swipes up on the screen | Swiping up action | New recommended mem
 
 
 * Postcondition: In the flowing memories page, memories will be sorted in terms of recommendation algorithm
+
+***
+
+
+## TestCase ID: COMMENT
+* Test Priority: High
+
+* Test Scenario: User comments on an existing story
+
+* Test Purpose: To ensure that commenting functionality works
+
+* Designed by: Akın İlerle
+
+* Design date: 01/04/2018
+
+* Executed by: -
+
+* Execution date: -
+
+* Related Requirements: 1.1.2.6.
+
+* Preconditions: User is logged in.
+
+
+Step | Test Step | Test Data | Expected Data | Actual Output
+-----|------|-------|-----|------
+Step #1 | Open a memory  | Click or tap on a memory in the main feed | Detailed memory page is opened | |
+Step #2 | Go to the comments section | Scroll to the comments section | Comments on the memory is shown | |
+Step #3 | Start creating a comment | Click or tap on new comment box. | Keyboard appears | |
+Step #4 | Write a comment | Type a comment | The comment is shown on the screen | |
+Step #5 | Finish writing the comment | Click or tap on send button | A confirmation appears and the comment is now listed with other comments | |
+
+* Postcondition: The database is updated.
 
 ***
 
