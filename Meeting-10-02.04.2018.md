@@ -2,8 +2,8 @@
 
 ### Details
 * **Date**: 02.04.2018
-* **Time**: 19.00
-* **Location**: 
+* **Time**: 19.00 - 20.10
+* **Location**: Bm B4
 
 ### Attendees
 * Ahmet Yasin Alp
