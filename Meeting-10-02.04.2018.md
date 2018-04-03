@@ -24,14 +24,14 @@
 * We review Create Memory Sequence Diagram.
 * We determine what we do about project 1. Our project is a bot that posts top trending 20 topics of twitter every day. So users can search for older trending topics.
    * **Backend**
-   * Pull trend topics and top 10 tweet for all topic.
-   * Api for trend topics and top tweets for every day.
-   * Post trends on twitter with a bot every day.
-   * Unit testing.
+      * Pull trend topics and top 10 tweet for all topic.
+      * Api for trend topics and top tweets for every day.
+      * Post trends on twitter with a bot every day.
+      * Unit testing.
    * **Frontend**
-   * Create mock-up.
-   * Implement UI part.
-   * Implement JS part.
+      * Create mock-up.
+      * Implement UI part.
+      * Implement JS part.
 
 Who | What | Due Date
 -----|------|-------
