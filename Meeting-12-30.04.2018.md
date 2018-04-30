@@ -13,7 +13,7 @@
 * Review our twitter api project
 
 ### Actions
-* We review Create Memory Sequence Diagram.
+* 
 
 
 Who | What | Due Date
