@@ -18,6 +18,8 @@
 
 ### Agenda
 
+* Review of work for this semester.
+* Analysing milestone report that describes homework, the deliverables and the status of work.
 
 ### Actions
 
