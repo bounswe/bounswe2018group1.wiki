@@ -4,4 +4,4 @@ The aim of this milestone is to complete successfully the project plan and the c
 
 # Deliverables
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
-* [Project Plan](https://github.com/bounswe/bounswe2018group1/blob/master/resources/Project%20Plan.pdf)
+* [Project Plan](https://github.com/bounswe/bounswe2018group1/wiki/Project-Plan)
