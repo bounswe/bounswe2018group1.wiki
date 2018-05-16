@@ -18,3 +18,7 @@
 
 ### Agenda
 * Review what we have done on twitter project and plan the rest of the work.
+
+### Actions
+* Reviewed our project.
+
