@@ -43,19 +43,24 @@
 
 # Milestone #4
 
-### Name Of Milestone
+### Project Plan
 
-#### Time: 19.05.2018
+#### Time: 25.02.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
-
+* Create a high level project plan that outlines the major activities and milestones, which 
+  helps us to track our progress in accorance with our plan as well as keep our plan up to date. 
+* The goal of the plan is to organize the work by estimating the effort and 
+  resources needed complete the tasks and to compare the execution (real life progress). 
+  This way we are able to assess how we are progressing.
+* Also it helps figure out the following questions:
+   * According to our plan, where should we be in our project now? 
+   * Where are we?
+   * What is the difference?
+   * What are our planning to do to make up the difference?
+* Note that this plan will be a very high level plan at this point.
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [Project Plan](https://github.com/bounswe/bounswe2018group1/wiki/Project-Plan)
 
 # Milestone #5
 
