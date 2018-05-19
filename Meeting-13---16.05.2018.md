@@ -33,29 +33,29 @@
 
 ### Actions
 
-#1 Documentation
- 	- Readme
-	- Wiki
-	- Label
-	- Git Guide
-	- Issue Styling
-#2 Communication
-	- Communication Plan
-#3 Requirement Analysis
-	- Requirements
-#4 Project Plan
-	- Project Plan
-#5 View Analysis  
-	-Mockups
-	-User Personas
-	-Scenarios	
-#6 Design	
-	-Use Cases
-	-Use Case Diagrams
-	-Class Diagrams
-	-Sequence Diagrams
-#7 Testing	
-	-Acceptance Test
+* 1 Documentation
+   * Readme
+   * Wiki
+   * Label
+   * Git Guide
+   * Issue Styling
+* 2 Communication
+   * Communication Plan
+* 3 Requirement Analysis
+   * Requirements
+* 4 Project Plan
+   * Project Plan
+* 5 View Analysis  
+   * Mockups
+   * User Personas
+   * Scenarios	
+* 6 Design	
+   * Use Cases
+   * Use Case Diagrams
+   * Class Diagrams
+   * Sequence Diagrams
+* 7 Testing	
+   * Acceptance Test
 
 Who | What | Due Date
 -----|------|-------
