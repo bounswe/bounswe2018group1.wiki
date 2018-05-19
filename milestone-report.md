@@ -1,8 +1,8 @@
-## Template
+# Milestone #1 
 
-### Milestone #1 nameOfMilestone
+### Name Of Milestone
 
-#### Time: <time>
+#### Time: 19.05.2918
 
 #### Objectives:
 * Objective #1:
