@@ -2,7 +2,7 @@
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
@@ -18,7 +18,7 @@
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
@@ -32,25 +32,20 @@
 
 # Milestone #3
 
-### Name Of Milestone
+### Requirement Analysis
 
-#### Time: 19.05.2918
+#### Time: 31.03.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
 
 # Milestone #4
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
@@ -66,7 +61,7 @@
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
@@ -82,7 +77,7 @@
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
@@ -98,7 +93,7 @@
 
 ### Name Of Milestone
 
-#### Time: 19.05.2918
+#### Time: 19.05.2018
 
 #### Objectives:
 * Objective #1:
