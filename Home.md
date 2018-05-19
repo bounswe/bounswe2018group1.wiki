@@ -1,5 +1,7 @@
 ### Welcome to the Bounswe2018 Group1 wiki!
 
+## [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
+
 ## [Twitter Project](https://github.com/bounswe/bounswe2018group1/tree/dev/twitter%20project)
 
 ## Group Members
