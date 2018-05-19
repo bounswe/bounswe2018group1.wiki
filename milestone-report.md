@@ -59,7 +59,7 @@
 
 # Milestone #5
 
-### Name Of Milestone
+### View Analysis
 
 #### Time: 19.05.2018
 
@@ -69,9 +69,11 @@
 * ...
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* Mockups:
+   * [Web](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
+   * [Mobile](https://github.com/bounswe/bounswe2018group1/wiki/android-mock)
+* [User Personas](https://github.com/bounswe/bounswe2018group1/wiki/Use-Case-Scenarios)
+* [Scenarios](https://github.com/bounswe/bounswe2018group1/wiki/Use-Case-Scenarios)
 
 # Milestone #6
 
