@@ -16,19 +16,18 @@
 
 # Milestone #2
 
-### Name Of Milestone
+### Communication Plan
 
-#### Time: 19.05.2018
+#### Time: 24.03.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
+* In order to have a healthy and precise communication among the members of our group, determining rules and conventions that has been accepted by every member.
+
+
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
+
 
 # Milestone #3
 
