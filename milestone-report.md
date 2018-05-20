@@ -89,19 +89,20 @@
 
 # Milestone #6
 
-### Name Of Milestone
+### Design
 
-#### Time: 19.05.2018
+#### Time: 06.04.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
+* Create diagrams for 3 use case scenarios.
+* Create class diagrams
+* Create Sequence Diagrams
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [Use Case Scenarios](https://github.com/bounswe/bounswe2018group1/wiki/Use-Case-Scenarios)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2018group1/wiki/use-case-diagram)
+* [Class Diagram](https://github.com/bounswe/bounswe2018group1/wiki/class-diagram)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2018group1/wiki/sequence-diagram)
 
 # Milestone #7
 
@@ -118,6 +119,5 @@
 * Deliverable #1:
 * Deliverable #2:
 * ...
-
 
 
