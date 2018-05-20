@@ -22,11 +22,13 @@
 
 #### Objectives:
 * In order to have a healthy and precise communication among the members of our group, determining rules and conventions that has been accepted by every member.
+* Determining a communicator for our group in order to have efficient communication between the group and teaching staff.
 
 
 
 #### Deliverables:
 * [Communication Plan](https://github.com/bounswe/bounswe2018group1/wiki/Communication-Plan)
+* [Meeting 1](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
 
 
 # Milestone #3
