@@ -37,9 +37,16 @@
 #### Time: 31.03.2018
 
 #### Objectives:
+* Objective #1: Identifying functional and non-functional requirements.
+* Objective #2: Prepending a glossary of terms about the requirements.
+* Objective #3: Getting feedback from the customer.
 
 #### Deliverables:
 * [Requirements](https://github.com/bounswe/bounswe2018group1/wiki/Requirements)
+* [Meeting 2 - 14.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-2---14.02.2018)
+* [Customer Meeting 1 15.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Customer-Meeting-1-15.02.2018)
+* [Meeting 3 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-3---19.02.2018)
+* [OnlineMeeting 2 24.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/OnlineMeeting-2---24.02.2018)
 
 # Milestone #4
 
