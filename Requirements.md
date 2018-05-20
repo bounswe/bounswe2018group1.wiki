@@ -61,8 +61,8 @@
    * **1.1.4.5.** Users shall be able to search memories based on tags.
 
 * **1.1.5. Homepage**
-   * **1.1.5.1.** Memories shall be listed based on popularity which is determined by comments/likes.
-   * **1.1.5.2.** Memories shall be shown based on memory location.
+   * **1.1.5.1.** Memories shall be listed based on popularity which is determined by comments/likes in homepage.
+   * **1.1.5.2.** Memories shall be shown based on memory location in homepage.
    * **1.1.5.3.** Users can go to a specific location and see all the memories there in the map.
 
 * **1.1.6. Profile page**
