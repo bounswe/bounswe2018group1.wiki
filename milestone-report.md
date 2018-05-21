@@ -1,13 +1,15 @@
 # Milestone #1 
 
-### Name Of Milestone
+### Documentation
 
-#### Time: 19.05.2018
+#### Time: 17.09.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
+* Readme page is the initial page that summarizes all the work done throughout this project and it describes what this project is related to.
+* Wiki page is the control page that allows surfing throgh the project in timeline. Also there are some personal wiki pages that describes each member of the group.
+* Labels are crucial for communication professionally when there is a need to assigning or reviewing.
+* Git Guide is designed to help members of this project and other people from other projects about GitHub.
+* Issue styling is also important in order to tasks are clear. 
 
 #### Deliverables:
 * Deliverable #1:
