@@ -12,9 +12,12 @@
 * Issue styling is also important in order to tasks are clear. 
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [README.md](https://github.com/bounswe/bounswe2018group1/blob/master/README.md)
+* [Group 1 Wiki](https://github.com/bounswe/bounswe2018group1/wiki)
+* [Labels](https://github.com/bounswe/bounswe2018group1/labels)
+* [Git Guide](https://guides.github.com)
+* [Issue Styling](https://github.com/bounswe/bounswe2018group1/wiki/IssueFormat)
+
 
 # Milestone #2
 
@@ -122,5 +125,4 @@
 * Deliverable #1:
 * Deliverable #2:
 * ...
-
 
