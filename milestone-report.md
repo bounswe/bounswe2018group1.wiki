@@ -112,17 +112,14 @@
 
 # Milestone #7
 
-### Name Of Milestone
-
-#### Time: 19.05.2018
+### Testing
+#### Time: 31.03.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
+* Design how our system should perform.
+* Figure our specific input/output relationships of our use cases.
+* Itemize each step with realistic input and expected output.
 
 #### Deliverables:
-* Deliverable #1:
-* Deliverable #2:
-* ...
+* [Test Cases](https://github.com/bounswe/bounswe2018group1/wiki/Test-Cases)
 
