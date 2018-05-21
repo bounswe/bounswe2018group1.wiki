@@ -117,7 +117,7 @@
 
 #### Objectives:
 * Design how our system should perform.
-* Figure our specific input/output relationships of our use cases.
+* Figure out specific input/output relationships of our use cases.
 * Itemize each step with realistic input and expected output.
 
 #### Deliverables:
