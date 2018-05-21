@@ -79,9 +79,9 @@
 #### Time: 19.05.2018
 
 #### Objectives:
-* Objective #1:
-* Objective #2:
-* ...
+* In order to get into the context of the application as much as possible, we created mock-ups.
+* To determine and understand our application's audience, we created user personas. And stated their acceptance criteria.
+* With these criterias we wrote use case scenarios to help us understand our project's requirements.
 
 #### Deliverables:
 * Mockups:
