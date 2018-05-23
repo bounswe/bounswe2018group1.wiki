@@ -51,6 +51,7 @@
 1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
 2. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
 3. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
+4. [Milestone Report](https://github.com/bounswe/bounswe2018group1/blob/master/resources/milestone%20report%20gorup01.pdf)
 
 ### Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
