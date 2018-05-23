@@ -1,6 +1,6 @@
 # Cmpe352 Milestone Report
 
-* [Milestone Report](https://drive.google.com/open?id=19lkIRMfZ-FFswG5pW7Y4KI3o9ch7FLwsmkkxcJ6t0n8)
+* [Milestone Report](https://github.com/bounswe/bounswe2018group1/blob/master/resources/milestone%20report%20gorup01.pdf)
 
 # Milestone #1 
 
