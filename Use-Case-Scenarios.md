@@ -18,7 +18,7 @@ As a middle aged person, I want to search for memories, view memories and annota
 
 **Persona**
 
-Cem Cemgil is a professor at Bogazici University, department of computer engineering. His is about 45 years old. He enjoys sharing old computer and technology stuff and he writes his old memories in his blog about technology and computer science. He is mostly interested in these topics. He even has a collection of 80's computer disks to write codes. He tells stories about how programming codes were once written in cards on his lectures.
+Cem Cemgil is a professor at Bogazici University, department of computer engineering. He is about 45 years old. He enjoys sharing old computer and technology stuff and he writes his old memories in his blog about technology and computer science. He is mostly interested in these topics. He even has a collection of 80's computer disks to write codes. He tells stories about how programming codes were once written in cards on his lectures.
 
 **Story**
 
