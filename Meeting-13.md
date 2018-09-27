@@ -10,9 +10,13 @@
 * Akın İlerle
 * Buse Ece Güldiken
 * Ziya Akyüz
+* Deniz Etkar
+* Emre Bilgili
+* Ahmet Yasin Alp
 
 ### Agenda
 * Review our project
+* Decide our weekly meeting date and hour
 
 ### Actions
 * 
