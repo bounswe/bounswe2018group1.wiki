@@ -20,7 +20,7 @@
 * Decide our weekly meeting date and hour.
 
 ### Actions
-* We created a doodle to decide when we meet weekly. Link is [here] (https://doodle.com/poll/xzcpw2gd7suykqz9) also.
+* We created a doodle to decide when we meet weekly. Link is [here](https://doodle.com/poll/xzcpw2gd7suykqz9) also.
 * We showed our mock ups to our new members.
 * We showed details of our project to our new members.
 
