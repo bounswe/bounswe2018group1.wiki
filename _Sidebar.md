@@ -10,6 +10,9 @@
 * [Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)
 * [Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
+* [Buse Ece Güldiken](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
+* [Emre Bilgili](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
+* [Ziya Akyüz](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
 
 ### Project
 * [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
