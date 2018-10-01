@@ -3,16 +3,16 @@
 ### Group Members
 * [Ahmet Yasin Alp](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
 * [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata)
-* <strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)</strike>
-* [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)
 * [Akın İlerle](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
-* [Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)
-* [Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)
-* [Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
 * [Buse Ece Güldiken](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
 * [Emre Bilgili](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
 * [Ziya Akyüz](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
+* <strike>[Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)</strike>
+* <strike>[Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)</strike>
+* <strike>[Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)</strike>
+* <strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)</strike>
+* <strike>[Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)</strike>
 
 ### Project
 * [Description](https://github.com/bounswe/bounswe2018group1/wiki/Project-Description)
