@@ -9,13 +9,16 @@
 ## Group Members
 * [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) (communicator)
 * [Ahmet Yasin Alp](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
-* [Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)
-* [Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)
-* [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)
 * [Akın İlerle](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
-* [Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)
-* [Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
+* [Buse Ece Güldiken](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
+* [Emre Bilgili](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
+* [Ziya Akyüz](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
+* <strike>[Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)</strike>
+* <strike>[Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)</strike>
+* <strike>[Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)</strike>
+* <strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)</strike>
+* <strike>[Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)</strike>
 
 ## Meeting Notes
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
