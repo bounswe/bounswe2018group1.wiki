@@ -3,7 +3,7 @@
 ### Group Members
 * [Ahmet Yasin Alp](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
 * [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata)
-* <strike>Cemal Aytekin</strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)
+* <strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)</strike>
 * [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)
 * [Akın İlerle](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
 * [Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)
