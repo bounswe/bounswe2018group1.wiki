@@ -12,12 +12,12 @@
 * Project plan.
 * Groups were decided as:
    * Frontend
-      * Ziya
+      * Utku
       * Ece
    * Backend
       * Buse
       * Akın
-      * Utku
+      * Ziya
    * Android
       * Emre
       * Deniz
