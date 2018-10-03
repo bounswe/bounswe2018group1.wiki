@@ -8,7 +8,7 @@
 * [Buse Ece Güldiken](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
 * [Emre Bilgili](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
 * [Ziya Akyüz](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
-* [Uku Bozdoğan](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan)
+* [Utku Bozdoğan](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan)
 * <strike>[Öncel Keleş](https://github.com/bounswe/bounswe2018group1/wiki/Öncel-Keleş)</strike>
 * <strike>[Volkan Yılmaz](https://github.com/bounswe/bounswe2018group1/wiki/Volkan-Yılmaz)</strike>
 * <strike>[Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)</strike>
