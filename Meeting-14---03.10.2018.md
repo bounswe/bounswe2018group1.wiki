@@ -19,7 +19,7 @@
       * Akın
       * Ziya
    * Android
-      * Emre
+      * [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
       * Deniz
       * Ahmet
 * Popular social media applications will be investigated such as Facebook, Twitter, Instagram...
@@ -30,4 +30,4 @@
 
 Who | What | Due Date
 -----|------|-------
-Emre Bilgili | Testing | 21.05.2018 23.55
+[Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili) | Testing | 21.05.2018 23.55
