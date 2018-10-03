@@ -30,4 +30,4 @@
 
 Who | What | Due Date
 -----|------|-------
-Emre | Testing | 21.05.2018 23.55
+Emre Bilgili | Testing | 21.05.2018 23.55
