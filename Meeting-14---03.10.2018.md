@@ -6,7 +6,7 @@
 * **Location**: Department Lounge
 
 ### Attendees
-* [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) (communicator)
+* [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata)
 * [Ahmet Yasin Alp](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
 * [Akın İlerle](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
 * [Deniz Etkar](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
