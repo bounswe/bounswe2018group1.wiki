@@ -14,10 +14,10 @@
    * Frontend
       * [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan)
       * [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata)
+      * [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
    * Backend
       * [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
       * [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
-      * [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
    * Android
       * [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
       * [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
@@ -30,4 +30,7 @@ To be updated...
 
 Who | What | Due Date
 -----|------|-------
-[Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili) | Testing | 21.05.2018 23.55
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Prepare project plan | 03.10.2018 19.00
+[Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan), * [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata), * [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz) | Study Bootstrap | 07.10.2018 23.55
+* [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken), * [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle) | Prepare classes | 03.10.2018 19.00
+* [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili), * [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar), * [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Create log in page. | Prepare classes | 03.10.2018 19.00
