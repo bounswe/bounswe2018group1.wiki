@@ -36,6 +36,7 @@
 * We prepared the project plan and uploaded it.
 * We readjusted groups and studied technologies to use for the project.
 * We made brainstorming for application and domain name.
+* We created related issues.
 
 ### To-Do
 
