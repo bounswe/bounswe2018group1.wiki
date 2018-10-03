@@ -12,16 +12,16 @@
 * Project plan.
 * Groups were decided as:
    * Frontend
-      * Utku
-      * Ece
+      * [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan)
+      * [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata)
    * Backend
-      * Buse
-      * Akın
-      * Ziya
+      * [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken)
+      * [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle)
+      * [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz)
    * Android
       * [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili)
-      * Deniz
-      * Ahmet
+      * [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar)
+      * [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
 * Popular social media applications will be investigated such as Facebook, Twitter, Instagram...
 * We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later, too.
 
