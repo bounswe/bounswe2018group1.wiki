@@ -33,7 +33,11 @@
 * We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later, too.
 
 ### Actions
-We prepared the project plan and uploaded it.
+* We prepared the project plan and uploaded it.
+* We readjusted groups and studied technologies to use for the project.
+* We made brainstorming for application and domain name.
+
+### To-Do
 
 Who | What | Due Date
 -----|------|-------
