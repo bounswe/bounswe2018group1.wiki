@@ -2,7 +2,7 @@
 
 ### Details
 * **Date**: 03.10.2018
-* **Time**: 18.00 - 19.00
+* **Time**: 18.00 - 19.15
 * **Location**: Department Lounge
 
 ### Attendees
