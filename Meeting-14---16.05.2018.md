@@ -6,13 +6,8 @@
 * **Location**: Department Lounge 
 
 ### Attendees
-* Ece Ata
-* Ahmet Yasin Alp
-* Akın İlerle
-* Deniz Etkar
-* Buse Ece Güldiken
-* Emre Bilgili
-* Ziya Akyüz
-* Utku Bozdoğan
+
 
 ### Agenda
+* Project plan.
+* Groups were decided as:
