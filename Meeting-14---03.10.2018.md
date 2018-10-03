@@ -2,8 +2,8 @@
 
 ### Details
 * **Date**: 03.10.2018
-* **Time**: 17.00 - 18.30
-* **Location**: Department Lounge 
+* **Time**: 18.00 - 19.00
+* **Location**: Department Lounge
 
 ### Attendees
 
@@ -26,3 +26,8 @@
 * We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later, too.
 
 ### Actions
+
+
+Who | What | Due Date
+-----|------|-------
+Ahmet Yasin Alp, Halil Samed Çıldır | Testing | 21.05.2018 23.55
