@@ -40,4 +40,4 @@ Who | What | Due Date
 [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Prepare project plan | 03.10.2018 19.00
 Frontend: [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan), [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata), [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz) | Study Bootstrap | 07.10.2018 23.55
 Backend: [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken), [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle) | Prepare classes | 03.10.2018 19.00
-Android: [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili), [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar), [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Create log in page | Prepare classes | 03.10.2018 19.00
+Android: [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili), [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar), [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Create log in page | 03.10.2018 19.00
