@@ -50,7 +50,8 @@
 1. [Meeting 10 - 02.04.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-10-02.04.2018)
 1. [Meeting 11 - 09.04.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-11-09.04.2018)
 1. [Meeting 12 - 30.04.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-12-30.04.2018)
-1. [Meeting 13 - 27.09.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-13)
+1. [Meeting 13 - 16.05.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-13---16.05.2018)
+1. [Meeting 14 - 27.09.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-14---27.09.2018
 1. [Meeting 15 - 03.10.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-15---03.10.2018)
 
 ### Milestones
