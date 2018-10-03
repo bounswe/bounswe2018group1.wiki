@@ -30,4 +30,4 @@
 
 Who | What | Due Date
 -----|------|-------
-Ahmet Yasin Alp, Halil Samed Çıldır | Testing | 21.05.2018 23.55
+Emre | Testing | 21.05.2018 23.55
