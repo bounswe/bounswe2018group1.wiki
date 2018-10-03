@@ -23,6 +23,6 @@
       * Deniz
       * Ahmet
 * Popular social media applications will be investigated such as Facebook, Twitter, Instagram...
-* We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later. 
+* We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later, too.
 
 ### Actions
