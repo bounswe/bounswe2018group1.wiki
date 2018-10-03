@@ -33,7 +33,7 @@
 * We will work on colour harmony for Web and Android interfaces. This will be applied to the logo of the application later, too.
 
 ### Actions
-To be updated...
+We prepared the project plan and uploaded it.
 
 Who | What | Due Date
 -----|------|-------
