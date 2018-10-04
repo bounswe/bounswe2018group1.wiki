@@ -26,7 +26,7 @@ One student of him read his blogs and suggested him to register to the Living Hi
 
 **Acceptance Criteria**
 
-As a professor and a computer geek I want to register, create memories with tags, edit memories from my profile page so that I can share my computer related knowledge with other people without any errors.
+As a professor and a computer geek I want to register, create memories with tags and annotations, edit memories from my profile page so that I can share my computer related knowledge with other people without any errors.
 
 [//]: # (id=3)
 ## Ece Ecevit
@@ -42,4 +42,4 @@ She immediately signed in and went to the homepage. While cruising around the ho
 
 **Acceptance Criteria**
 
-As a university student I want to sign in, see what is most popular, change my bio and name from profile page so that I can one day be the most popular user.
+As a university student, I want to sign in, see what is most popular, change my bio from my profile and add annotations to other memories so that I can one day be the most popular user.
