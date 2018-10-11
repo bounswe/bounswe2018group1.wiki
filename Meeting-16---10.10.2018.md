@@ -35,8 +35,8 @@
 
 Who | What | Due Date
 -----|------|-------
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Revise the milestones | 16.10.2018 13.00
-[Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Revise the requirements | 16.10.2018 13.00
-Frontend: [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan), [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata), [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz) | Integrate the login page with the API | 16.10.2018 13.00
-Backend: [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken), [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle) | Make validity checks inside the register API and return a more descriptive error | 16.10.2018 13.00
-Android: [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili), [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar), [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Integrate the login page with the API | 16.10.2018 13.00
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Revise the milestones | 14.10.2018 23.59
+[Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Revise the requirements | 14.10.2018 23.59
+Frontend: [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan), [Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata), [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz) | Integrate the login page with the API | 14.10.2018 23.59
+Backend: [Buse](https://github.com/bounswe/bounswe2018group1/wiki/Buse-Ece-Güldiken), [Akın](https://github.com/bounswe/bounswe2018group1/wiki/Akın-İlerle) | Make validity checks inside the register API and return a more descriptive error | 14.10.2018 23.59
+Android: [Emre](https://github.com/bounswe/bounswe2018group1/wiki/Emre-Bilgili), [Deniz](https://github.com/bounswe/bounswe2018group1/wiki/Deniz-Etkar), [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Integrate the login page with the API | 14.10.2018 23.59
