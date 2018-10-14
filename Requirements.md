@@ -3,61 +3,54 @@
 ## Glossaries
 * **Admin**: A person who can manage other users' sharing and memories on the system.
 
-* **Unregistered User**: A person who anonymously viewing and searching memories, but can't do any editing.
-* **Registered User**: A person who has an account, can share memories and can see others' profile pages.
-* **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of a memory which is relevant with the content.
+* **User**: A person who anonymously viewing and searching memories, but can't do any editing.
+* **Member**: A person who has an account, can share memories and can see others' profile pages.
+* **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of text or rectangular area of a photo which is relevant with the content.
 * **Username**: A specific handle that is unique for each registered user.
-* **Password**: A specific sequence of characters that will allow registered users to access to the system.
-* **Memory**: Memory is the way users share a post in our app/website. It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
-* **Story**: Text explanation of the memory.
-* **Profile Page**: A page that is unique to each user where users can see the memories shared by the owner of that profile page.
+* **Password**: A specific sequence of characters that will allow members to access to the system.
+* **Memory**: Memory is the way users share a post in our app/website. It can contain multiple stories.
+* **Story**:  It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
+* **Profile Page**: A page that is unique to each user where members can see the memories shared by the owner of that profile page.
 
 ## 1.Functional Requirements
 	
 ### 1.1. User Requirements
 
-* **1.1.1. Unregistered Users**
-   * **1.1.1.1. Register**
-      * **1.1.1.1.1.** Unregistered users shall be able to register to the system.
-      * **1.1.1.1.2.** Registration form contains mandatory fields which are username, 
-                   password and e-mail address.
-      * **1.1.1.1.3.** Unregistered Users shall be able to use authenticate with their Facebook accounts while registering.
-   * **1.1.1.2.** Unregistered Users shall be able to search, browse for memories.
-   * **1.1.1.3.** Unregistered Users should not be able to create new memories.
-   * **1.1.1.4.** Unregistered Users should not be able to like or comment current memories.
-   * **1.1.1.5.** Unregistered Users should not be able to do annotations on the memories.
-   * **1.1.1.6.** Unregistered Users should not be able to visit any profile page.
+* **1.1.1. Users**
+   * **1.1.1.2.** Users should not be able to like or comment current memories.
+   * **1.1.1.3.** Users should not be able to do annotations on the memories.
 
-* **1.1.2. Registered Users**
-   * **1.1.2.1.** Registered users shall be able to login.
-   * **1.1.2.2.** Registered users shall be able to logout.
-   * **1.1.2.3.** Registered users shall be able to share memories.
-   * **1.1.2.4.** Registered users shall be able to search in memories.
-   * **1.1.2.5.** Registered users shall be able to change his/her password and e-mail.
-   * **1.1.2.6.** Registered users shall be able to leave a comment to a memory.
-   * **1.1.2.7.** Registered users shall be able to like a memory.
-   * **1.1.2.8.** Registered users shall be able to see a list of his/her memories in their profile page.
-   * **1.1.2.9.** Registered users shall be able to add annotations to the memories.
-   * **1.1.2.10.** Registered users shall be able to see a list of memories that he/she liked.
+* **1.1.2. Login/Logout and Register**
+    * **1.1.2.1. Register**
+        * **1.1.2.1.1.** Users shall be able to register to the system.
+        * **1.1.2.1.2.** Registration form contains mandatory fields which are username, 
+                   password and e-mail address.
+        * **1.1.2.1.3.** Users shall be able to use authenticate with their Facebook accounts while registering.
+    * **1.1.2.2. Login/Logout**
+        * **1.1.2.2.1** Members shall be able to login with email adress/username and password.
+        * **1.1.2.2.2** Members who already logged in shall be able to logout.
+        * **1.1.2.2.3** Members shall be able to change his/her password and e-mail.
 
 * **1.1.3. Memory Features**
-   * **1.1.3.1.** Users shall be able to add location information to memories.
-      * **1.1.3.1.1.** Location shall be able to have map support. 
-   * **1.1.3.2.** Users shall be able to add time information to memories.
-      * **1.1.3.2.1.** Time information shall be able to contain the date or the time interval of the memory.
-      * **1.1.3.2.2.** Time information shall be able to contain the date that the memory is added to the system.
-   * **1.1.3.3.** Users shall be able to add photos to memories.
-   * **1.1.3.4.** Users shall be able to add audio to memories.
-   * **1.1.3.5.** Users shall be able to add video to memories.
-   * **1.1.3.6.** Users shall be able to add story to memories.
-   * **1.1.3.7.** Users should be able to add tags to memories.
+    * **1.1.3.1.** Members should be able to create and share memories.
+    * **1.1.3.2.** Memories consists of stories.
+    * **1.1.3.3.** Members shall be able to add location information to stories.
+      * **1.1.3.3.1.** Location shall be able to have map support. 
+    * **1.1.3.4.** Members shall be able to add time information to stories.
+      * **1.1.3.4.1.** Time information shall be able to contain the date or the time interval of the story.
+      * **1.1.3.4.2.** Time information shall be able to contain the date that the memory is added to the system.
+    * **1.1.3.5.** Members shall be able to add photos to stories.
+    * **1.1.3.6.** Members shall be able to add audio to stories.
+    * **1.1.3.7.** Members shall be able to add video to stories.
+    * **1.1.3.8.** Medias are added to stories as attachments.
+    * **1.1.3.9.** Members should be able to add tags to memories.
 
 * **1.1.4. Search Conditions**
    * **1.1.4.1.** Users shall be able to search memories based on location.
    * **1.1.4.2.** Users shall be able to search memories based on username.
    * **1.1.4.3.** Users shall be able to search memories based on a spesific string  
               in stories.
-   * **1.1.4.4.** Users shall be able to search memories based on the time of the memory.
+   * **1.1.4.4.** Users shall be able to search memories based on the times of the memory.
    * **1.1.4.5.** Users shall be able to search memories based on tags.
 
 * **1.1.5. Homepage**
@@ -66,18 +59,26 @@
    * **1.1.5.3.** Users can go to a specific location and see all the memories there in the map.
 
 * **1.1.6. Profile page**
-   * **1.1.6.1. User's own profile page**
-      * **1.1.6.1.1.** Users shall be able to see their posted memories in their profile pages.
-      * **1.1.6.1.2.** Users should be able to edit his/her memories in their profile pages.
-      * **1.1.6.1.3.** Users should be able to delete his/her memories in their profile pages.
-      * **1.1.6.1.4.** Users should be able to edit his/her bio in their profile pages.
-   * **1.1.6.2. Other user's profile pages**
-      * **1.1.6.2.1.** Users shall be able to see the memories other users posted in their profile page.
+    * **1.1.6.1.** Profile pages are visible to members.
+   * **1.1.6.2. Members's own profile page**
+      * **1.1.6.2.1.** Members shall be able to see a list of memories that he/she liked.
+      * **1.1.6.2.2.** Members shall be able to see their posted memories in their profile pages.
+      * **1.1.6.2.3.** Members should be able to edit his/her memories in their profile pages.
+      * **1.1.6.2.4.** Members should be able to delete his/her memories in their profile pages.
+      * **1.1.6.2.5.** Members should be able to edit his/her bio in their profile pages.
+      * **1.1.6.2.6.** Members should be able to add birthday, gender information(unknown if it is not set), places that they lived to thier profiles.
+   * **1.1.6.3. Other members's profile pages**
+      * **1.1.6.3.1.** Members shall be able to see the memories other members posted in their profile page.
 
-* **1.1.7 Annotations**
-   * **1.1.7.1.** Users shall be able to add annotation to images in a memory.
-   * **1.1.7.2.** Users shall be able to add annotation to a specified part of a story in a memory.
-   * **1.1.7.3.** Users shall be able to add annotation to a specified part of a comment in a memory.
+* **1.1.7 Feedback**
+    * **1.1.7.1.** Members shall be able to leave a comment to a memory.
+    * **1.1.7.2.** Members shall be able to like a memory.
+    * **1.1.7.2.** Members shall be able to leave an annotation.
+
+* **1.1.8 Annotations**
+   * **1.1.8.1.** Members shall be able to add annotation to images in a memory by choosing a rectangular area of the image.
+   * **1.1.8.2.** Members shall be able to add annotation to a specified part of a text in a story.
+   * **1.1.8.3.** Members shall be able to add annotation to a specified part of a comment in a memory.
 
 ### 1.2. System Requirements
 
@@ -105,7 +106,7 @@
    * **2.2.3.** Users shall navigate to every page within the application using at most 3 links.
 
 * **2.3 Annotation**
-   * **2.3.1.** The W3C Web Annotation Data Model shall be used to annotate items.
+   * **2.3.1.** The annotations must be compliant with The W3C Web Annotation Data Model.
 
 * **2.4 Performance**
    * **2.4.1** The system should be able to respond to requests within 3 seconds with at least 16 mbit internet speed.
