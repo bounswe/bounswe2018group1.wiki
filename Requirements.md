@@ -8,8 +8,8 @@
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of text or rectangular area of a photo which is relevant with the content.
 * **Username**: A specific handle that is unique for each registered user.
 * **Password**: A specific sequence of characters that will allow members to access to the system.
-* **Memory**: Memory is the way users share a post in our app/website. It can contain multiple stories.
 * **Story**:  It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
+* **Memory**: Memory is the way users share a post in our app/website. It can contain multiple stories.
 * **Profile Page**: A page that is unique to each user where members can see the memories shared by the owner of that profile page.
 
 ## 1.Functional Requirements
