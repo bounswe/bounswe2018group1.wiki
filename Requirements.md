@@ -4,13 +4,14 @@
 * **Admin**: A person who can manage other users' sharing and memories on the system.
 
 * **User**: A person who anonymously viewing and searching memories, but can't do any editing.
-* **Member**: A person who has an account, can share memories and can see others' profile pages.
+* **Member**: A person who has an account and logged in, can share memories and can see others' profile pages.
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of text or rectangular area of a photo which is relevant to the content.
 * **Username**: A specific handle that is unique for each registered user.
 * **Password**: A specific sequence of characters that will allow members to access the system.
 * **Story**:  It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
 * **Memory**: Memory is the way users share a post in our app/website. It can contain multiple stories.
 * **Profile Page**: A page that is unique to each user where members can see the memories shared by the owner of that profile page.
+* **Location**: Location can be a region or can be a path.
 
 ## 1.Functional Requirements
 	
@@ -22,10 +23,11 @@
 
 * **1.1.2. Login/Logout and Register**
     * **1.1.2.1. Register**
-        * **1.1.2.1.1.** Users shall be able to register to the system.
+        * **1.1.2.1.1.** Users shall be able to register using email verification system.
         * **1.1.2.1.2.** Registration form contains mandatory fields which are username, 
                    password and e-mail address.
         * **1.1.2.1.3.** Users shall be able to use authenticate with their Facebook accounts while registering.
+        * **1.1.2.1.4.** Users shall be able to reset their password by using a link that is sent to their verified email.
     * **1.1.2.2. Login/Logout**
         * **1.1.2.2.1** Members shall be able to login with email address/username and password.
         * **1.1.2.2.2** Members who already logged in shall be able to log out.
