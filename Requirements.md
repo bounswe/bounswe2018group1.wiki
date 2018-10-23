@@ -53,22 +53,22 @@
    * **1.1.4.4.** Users shall be able to search memories based on the times of the memory.
    * **1.1.4.5.** Users shall be able to search memories based on tags.
 
-* **1.1.5. Homepage**
+* **1.1.5. Browse**
    * **1.1.5.1.** Memories shall be listed based on popularity which is determined by comments/likes in homepage.
    * **1.1.5.2.** Memories shall be shown based on memory location in homepage.
    * **1.1.5.3.** Users can go to a specific location and see all the memories there in the map.
 
-* **1.1.6. Profile page**
-    * **1.1.6.1.** Profile pages are visible to members.
-   * **1.1.6.2. Members's own profile page**
+* **1.1.6. Profile**
+    * **1.1.6.1.** Profiles are visible to members.
+   * **1.1.6.2. Members's own profile**
       * **1.1.6.2.1.** Members shall be able to see a list of memories that he/she liked.
-      * **1.1.6.2.2.** Members shall be able to see their posted memories in their profile pages.
-      * **1.1.6.2.3.** Members should be able to edit his/her memories in their profile pages.
-      * **1.1.6.2.4.** Members should be able to delete his/her memories in their profile pages.
-      * **1.1.6.2.5.** Members should be able to edit his/her bio in their profile pages.
+      * **1.1.6.2.2.** Members shall be able to see their posted memories in their profiles.
+      * **1.1.6.2.3.** Members should be able to edit his/her memories in their profiles.
+      * **1.1.6.2.4.** Members should be able to delete his/her memories in their profiles.
+      * **1.1.6.2.5.** Members should be able to edit his/her bio in their profiles.
       * **1.1.6.2.6.** Members should be able to add birthday, gender information(unknown if it is not set), places that they lived to thier profiles.
-   * **1.1.6.3. Other members's profile pages**
-      * **1.1.6.3.1.** Members shall be able to see the memories other members posted in their profile page.
+   * **1.1.6.3. Other members's profiles**
+      * **1.1.6.3.1.** Members shall be able to see the memories other members posted in their profiles.
 
 * **1.1.7 Feedback**
     * **1.1.7.1.** Members shall be able to leave a comment to a memory.
