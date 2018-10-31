@@ -18,8 +18,8 @@
 ### 1.1. User Requirements
 
 * **1.1.1. Users**
-   * **1.1.1.2.** Users should not be able to like or comment on current memories.
-   * **1.1.1.3.** Users should not be able to do annotations on the memories.
+   * **1.1.1.1.** Users should not be able to like or comment on current memories.
+   * **1.1.1.2.** Users should not be able to do annotations on the memories.
 
 * **1.1.2. Login/Logout and Register**
     * **1.1.2.1. Register**
