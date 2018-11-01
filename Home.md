@@ -2,6 +2,9 @@
 
 ## Milestone Report
 ### Milestone Report for 352
+1. [Milestone 1](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
+1. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
+1. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
 * [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
 ### Milestone Report for 451
 * [Milestone Report-1]()
@@ -59,11 +62,6 @@
    * [Web](https://github.com/bounswe/bounswe2018group1/wiki/web-mock)
    * [Android](https://github.com/bounswe/bounswe2018group1/wiki/android-mock)
 * [Test Cases](https://github.com/bounswe/bounswe2018group1/wiki/Test-Cases)
-
-### Milestones
-1. [Milestone 1 - 19.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
-1. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
-1. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
 
 ### Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
