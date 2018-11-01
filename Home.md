@@ -1,17 +1,5 @@
 ### Welcome to the Bounswe2018 Group1 wiki!
 
-## Milestone Report
-### Milestone Report for 352
-1. [Milestone 1](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
-1. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
-1. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
-* [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
-### Milestone Report for 451
-* [Milestone Report-1]()
-
-## Twitter Project
-* [Twitter Project](https://github.com/bounswe/bounswe2018group1/tree/dev/twitter%20project)
-
 ## Group Members
 * [Ece Ata](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) (communicator)
 * [Ahmet Yasin Alp](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp)
@@ -26,6 +14,18 @@
 * <strike>[Halil Samed Çıldır](https://github.com/bounswe/bounswe2018group1/wiki/Halil-Samed-Çıldır)</strike>
 * <strike>[Cemal Aytekin](https://github.com/bounswe/bounswe2018group1/wiki/Cemal-Aytekin)</strike>
 * <strike>[Hatice Melike Ecevit](https://github.com/bounswe/bounswe2018group1/wiki/Hatice-Melike-Ecevit)</strike>
+
+## Milestone Report
+### Milestone Report for 352
+1. [Milestone 1](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
+1. [Milestone 2](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-2)
+1. [Milestone 3](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-3)
+* [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
+### Milestone Report for 451
+* [Milestone Report-1]()
+
+## Twitter Project
+* [Twitter Project](https://github.com/bounswe/bounswe2018group1/tree/dev/twitter%20project)
 
 ## Meeting Notes
 1. [Meeting 1 - 08.02.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-1--08.02.2018)
