@@ -63,7 +63,7 @@
 4. [Milestone Report](https://github.com/bounswe/bounswe2018group1/blob/master/resources/milestone%20report%20gorup01.pdf)
 
 ### Milestones for 451
-1. [Milestone 1]()
+1. [Milestone 1](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-Report---1)
 
 ### Research
 * [Favourite Repositories](https://github.com/bounswe/bounswe2018group1/wiki/FavouriteRepositories)
