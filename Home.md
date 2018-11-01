@@ -1,9 +1,9 @@
 ### Welcome to the Bounswe2018 Group1 wiki!
 
 ## Milestone Report
-# Milestone Report for 352
+### Milestone Report for 352
 * [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
-# Milestone Report for 451
+### Milestone Report for 451
 * [Milestone Report-1]()
 
 ## Twitter Project
