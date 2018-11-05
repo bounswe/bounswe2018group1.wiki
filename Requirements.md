@@ -8,8 +8,7 @@
 * **Annotation**: Explanatory content attached to an item. A comment or note that is left to a specified part of text or rectangular area of a photo which is relevant to the content.
 * **Username**: A specific handle that is unique for each registered user.
 * **Password**: A specific sequence of characters that will allow members to access the system.
-* **Story**:  It can contain images, videos, audios, texts and it has a specific time (this can be a time interval) and a location (this can be a region).
-* **Memory**: Memory is the way users share a post in our app/website. It can contain multiple stories.
+* **Memory**: Memory is the way users share a post in our application and website. It can contain images, videos, audios, texts. It has a specific time or time interval with start and end times of the interval. It has a location list includes one or more locations.
 * **Profile Page**: A page that is unique to each user where members can see the memories shared by the owner of that profile page.
 * **Location**: Location can be a region or can be a path.
 
@@ -35,23 +34,20 @@
 
 * **1.1.3. Memory Features**
     * **1.1.3.1.** Members should be able to create and share memories.
-    * **1.1.3.2.** Memories consist of stories.
-    * **1.1.3.3.** Members shall be able to add location information to stories.
+    * **1.1.3.3.** Members shall be able to add location information to memories.
       * **1.1.3.3.1.** Location shall be able to have map support. 
-    * **1.1.3.4.** Members shall be able to add time information to stories.
-      * **1.1.3.4.1.** Time information shall be able to contain the date or the time interval of the story.
-      * **1.1.3.4.2.** Time information shall be able to contain the date that the memory is added to the system.
-    * **1.1.3.5.** Members shall be able to add photos to stories.
-    * **1.1.3.6.** Members shall be able to add audio to stories.
-    * **1.1.3.7.** Members shall be able to add video to stories.
-    * **1.1.3.8.** Media are added to stories as attachments.
+    * **1.1.3.4.** Members shall be able to add time information to memories.
+      * **1.1.3.4.1.** Time information shall be able to contain the date or the time interval of the memory.
+    * **1.1.3.5.** Members shall be able to add photos to memories.
+    * **1.1.3.6.** Members shall be able to add audio to memories.
+    * **1.1.3.7.** Members shall be able to add video to memories.
+    * **1.1.3.8.** Media are added to memories as attachments.
     * **1.1.3.9.** Members should be able to add tags to memories.
 
 * **1.1.4. Search Conditions**
    * **1.1.4.1.** Users shall be able to search memories based on location.
    * **1.1.4.2.** Users shall be able to search memories based on username.
-   * **1.1.4.3.** Users shall be able to search memories based on a specific string  
-              in stories.
+   * **1.1.4.3.** Users shall be able to search memories based on a specific string.
    * **1.1.4.4.** Users shall be able to search memories based on the times of the memory.
    * **1.1.4.5.** Users shall be able to search memories based on tags.
 
@@ -79,7 +75,7 @@
 
 * **1.1.8 Annotations**
    * **1.1.8.1.** Members shall be able to add annotation to images in a memory by choosing a rectangular area of the image.
-   * **1.1.8.2.** Members shall be able to add annotation to a specified part of a text in a story.
+   * **1.1.8.2.** Members shall be able to add annotation to a specified part of a text in a memory.
    * **1.1.8.3.** Members shall be able to add annotation to a specified part of a comment in a memory.
 
 ### 1.2. System Requirements
@@ -90,7 +86,7 @@
       * **1.2.1.1.2.** Recommendations shall be based on location.
       * **1.2.1.1.3.** Recommendations shall be based on tags.
       * **1.2.1.1.4.** Recommendations shall be based on the date of the memory.
-      * **1.2.1.1.5.** Recommendations shall be based on the story text itself.
+      * **1.2.1.1.5.** Recommendations shall be based on the memory text itself.
 
 
 
