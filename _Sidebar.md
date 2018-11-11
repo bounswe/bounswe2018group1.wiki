@@ -55,6 +55,7 @@
 1. [Meeting 15 - 03.10.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-15---03.10.2018)
 1. [Meeting 16 - 10.10.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-16---10.10.2018)
 1. [Meeting 17 - 20.10.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-17---20.10.2018)
+1. [Meeting 18 - 10.11.2018](https://github.com/bounswe/bounswe2018group1/wiki/Meeting-18---10.11.2018)
 
 ### Milestones for 352
 1. [Milestone 1](https://github.com/bounswe/bounswe2018group1/wiki/Milestone-1---19.02.2018)
