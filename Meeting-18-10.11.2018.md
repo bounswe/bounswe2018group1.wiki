@@ -12,8 +12,9 @@ Buse Ece Güldiken
 Akın İlerle ( Online )
 
 * Agenda
-Sync of frontend and android and update of backend connection
+Synchronization of frontend and android and update of backend connection
 
 * Actions
 Making profile page
-Rearrangement of memory and profile fields at http request
+Rearrangement of memory and profile fields at http requests
+***
