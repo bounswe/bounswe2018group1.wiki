@@ -23,6 +23,7 @@
 * [Milestone Report](https://github.com/bounswe/bounswe2018group1/wiki/milestone-report)
 ### Milestone Report for 451
 * [Milestone Report-1](https://github.com/bounswe/bounswe2018group1/blob/ad83f0302d48962ec00c181ba2aa466ed4188ec3/resources/CMPE%20451%20Milestone%20-%201.pdf)
+* [Milestone Report-2](https://github.com/bounswe/bounswe2018group1/blob/master/resources/CMPE%20451%20Group%201%20Milestone%202.pdf)
 
 ## Twitter Project
 * [Twitter Project](https://github.com/bounswe/bounswe2018group1/tree/dev/twitter%20project)
