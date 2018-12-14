@@ -28,7 +28,7 @@
 Who | What | Due Date
 -----|------|-------
 Everyone | Read all annotation imlementation. | 15.12.2018 23.59
-[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Add time zone to add memory page. Add location points on map view. Add more button to add memory page. Add profil page to user profile page. Complete show memory page. | 15.12.2018 23.59
+[Ece](https://github.com/bounswe/bounswe2018group1/wiki/Ece-Ata) | Add time zone to add memory page. Add location points on map view. Add more button to add memory page. Add profil picture to user profile page. Complete show memory page. | 15.12.2018 23.59
 [Utku](https://github.com/bounswe/bounswe2018group1/wiki/Utku-Bozdoğan) | Add comment and like to both add and show memory pages. Add popup to login notification. | 15.12.2018 23.59
 [Ahmet](https://github.com/bounswe/bounswe2018group1/wiki/Ahmet-Yasin-Alp) | Add time zone to add memory page. Add upload file. | 15.12.2018 23.59
 [Ziya](https://github.com/bounswe/bounswe2018group1/wiki/Ziya-Akyüz) |  | 15.12.2018 23.59
