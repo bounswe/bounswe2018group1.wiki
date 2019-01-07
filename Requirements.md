@@ -23,7 +23,7 @@
 * **1.1.2. Login/Logout and Register**
     * **1.1.2.1. Register**
         * **1.1.2.1.1.** Users shall be able to register using email verification system.
-        * **1.1.2.1.2.** Registration form contains mandatory fields which are username, 
+        * **1.1.2.1.2.** Registration form contains mandatory fields which are username, first name, last name,
                    password and e-mail address.
         * **1.1.2.1.3.** Users shall be able to use authenticate with their Facebook accounts while registering.
         * **1.1.2.1.4.** Users shall be able to reset their password by using a link that is sent to their verified email.
